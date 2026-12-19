@@ -1,0 +1,29 @@
+base: base.yaml
+experiment: e3_zoo
+data:
+  requests_per_topology: 800
+  bandwidth_range:
+  - 10.0
+  - 100.0
+  mean_duration: 60.0
+solvers:
+- name: yen_filter
+  k: 32
+- name: min_sum_util
+  k: 32
+  candidates: 8
+- name: min_max_util
+  k: 32
+  candidates: 8
+- name: max_bottleneck
+  k: 32
+  candidates: 8
+- bw_pruned_dijkstra
+- widest_shortest
+- least_loaded
+decompose:
+  full: gtn
+  control: yen_filter
+  baseline: bw_pruned_dijkstra
+eval:
+  seeds: 5

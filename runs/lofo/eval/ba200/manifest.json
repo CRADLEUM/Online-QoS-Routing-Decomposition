@@ -1,0 +1,214 @@
+{
+  "argv": [
+    "scripts/run_e4.py",
+    "--config",
+    "configs/e3_zoo.yaml",
+    "--set",
+    "data.splits.test=[{kind: barabasi_albert, n: 200, m: 2, name: ba200}]",
+    "--set",
+    "data.poisson_load=5.5",
+    "--set",
+    "solvers=[{name: gtn, as: gtn_nsfnet, checkpoints: [runs/nsfnet/s0/best.pt, runs/nsfnet/s1/best.pt, runs/nsfnet/s2/best.pt, runs/nsfnet/s3/best.pt, runs/nsfnet/s4/best.pt, runs/nsfnet/s5/best.pt, runs/nsfnet/s6/best.pt, runs/nsfnet/s7/best.pt, runs/nsfnet/s8/best.pt, runs/nsfnet/s9/best.pt]}, {name: gtn, as: gtn_wax, checkpoints: [runs/lofo/trainwax/s0/best.pt, runs/lofo/trainwax/s1/best.pt, runs/lofo/trainwax/s2/best.pt, runs/lofo/trainwax/s3/best.pt, runs/lofo/trainwax/s4/best.pt, runs/lofo/trainwax/s5/best.pt, runs/lofo/trainwax/s6/best.pt, runs/lofo/trainwax/s7/best.pt, runs/lofo/trainwax/s8/best.pt, runs/lofo/trainwax/s9/best.pt]}, {name: gtn, as: gtn_ba,  checkpoints: [runs/lofo/trainba/s0/best.pt, runs/lofo/trainba/s1/best.pt, runs/lofo/trainba/s2/best.pt, runs/lofo/trainba/s3/best.pt, runs/lofo/trainba/s4/best.pt, runs/lofo/trainba/s5/best.pt, runs/lofo/trainba/s6/best.pt, runs/lofo/trainba/s7/best.pt, runs/lofo/trainba/s8/best.pt, runs/lofo/trainba/s9/best.pt]}, {name: yen_filter, k: 32}, {name: min_sum_util, k: 32, candidates: 8}, bw_pruned_dijkstra, least_loaded]",
+    "--set",
+    "decompose.full=gtn_nsfnet",
+    "--set",
+    "data.link.loss=[0.0,0.003]",
+    "--out",
+    "runs/lofo/eval/ba200",
+    "--quiet"
+  ],
+  "config": {
+    "data": {
+      "bandwidth_range": [
+        10.0,
+        100.0
+      ],
+      "classes": [
+        {
+          "b_min": 2.0,
+          "d_max": 60.0,
+          "l_max": 0.01,
+          "name": "voice",
+          "weight": 1.0
+        },
+        {
+          "b_min": 20.0,
+          "d_max": 100.0,
+          "l_max": 0.02,
+          "name": "video",
+          "weight": 1.0
+        },
+        {
+          "b_min": 5.0,
+          "d_max": 150.0,
+          "l_max": 0.05,
+          "name": "besteffort",
+          "weight": 1.0
+        },
+        {
+          "b_min": 1.0,
+          "d_max": 40.0,
+          "l_max": 0.005,
+          "name": "control",
+          "weight": 1.0
+        }
+      ],
+      "link": {
+        "capacities": [
+          100.0,
+          400.0,
+          1000.0
+        ],
+        "delay_ms": [
+          1.0,
+          20.0
+        ],
+        "loss": [
+          0.0,
+          0.003
+        ]
+      },
+      "mean_duration": 60.0,
+      "poisson_load": 5.5,
+      "requests_per_topology": 800,
+      "seed": 20261217,
+      "splits": {
+        "test": [
+          {
+            "kind": "barabasi_albert",
+            "m": 2,
+            "n": 200,
+            "name": "ba200"
+          }
+        ],
+        "train": [
+          {
+            "kind": "named",
+            "name": "nsfnet"
+          }
+        ],
+        "val": [
+          {
+            "beta": 0.3,
+            "kind": "waxman",
+            "n": 30,
+            "name": "wax30_val"
+          }
+        ]
+      }
+    },
+    "decompose": {
+      "baseline": "bw_pruned_dijkstra",
+      "control": "yen_filter",
+      "full": "gtn_nsfnet"
+    },
+    "env": {
+      "delay_shaping": 0.05,
+      "max_hops": 32,
+      "reject_reward": -0.05,
+      "success_reward": 1.0,
+      "violation_penalty": -1.0
+    },
+    "eval": {
+      "bootstrap_resamples": 10000,
+      "confidence": 0.95,
+      "seeds": 5
+    },
+    "experiment": "e3_zoo",
+    "solvers": [
+      {
+        "as": "gtn_nsfnet",
+        "checkpoints": [
+          "runs/nsfnet/s0/best.pt",
+          "runs/nsfnet/s1/best.pt",
+          "runs/nsfnet/s2/best.pt",
+          "runs/nsfnet/s3/best.pt",
+          "runs/nsfnet/s4/best.pt",
+          "runs/nsfnet/s5/best.pt",
+          "runs/nsfnet/s6/best.pt",
+          "runs/nsfnet/s7/best.pt",
+          "runs/nsfnet/s8/best.pt",
+          "runs/nsfnet/s9/best.pt"
+        ],
+        "name": "gtn"
+      },
+      {
+        "as": "gtn_wax",
+        "checkpoints": [
+          "runs/lofo/trainwax/s0/best.pt",
+          "runs/lofo/trainwax/s1/best.pt",
+          "runs/lofo/trainwax/s2/best.pt",
+          "runs/lofo/trainwax/s3/best.pt",
+          "runs/lofo/trainwax/s4/best.pt",
+          "runs/lofo/trainwax/s5/best.pt",
+          "runs/lofo/trainwax/s6/best.pt",
+          "runs/lofo/trainwax/s7/best.pt",
+          "runs/lofo/trainwax/s8/best.pt",
+          "runs/lofo/trainwax/s9/best.pt"
+        ],
+        "name": "gtn"
+      },
+      {
+        "as": "gtn_ba",
+        "checkpoints": [
+          "runs/lofo/trainba/s0/best.pt",
+          "runs/lofo/trainba/s1/best.pt",
+          "runs/lofo/trainba/s2/best.pt",
+          "runs/lofo/trainba/s3/best.pt",
+          "runs/lofo/trainba/s4/best.pt",
+          "runs/lofo/trainba/s5/best.pt",
+          "runs/lofo/trainba/s6/best.pt",
+          "runs/lofo/trainba/s7/best.pt",
+          "runs/lofo/trainba/s8/best.pt",
+          "runs/lofo/trainba/s9/best.pt"
+        ],
+        "name": "gtn"
+      },
+      {
+        "k": 32,
+        "name": "yen_filter"
+      },
+      {
+        "candidates": 8,
+        "k": 32,
+        "name": "min_sum_util"
+      },
+      "bw_pruned_dijkstra",
+      "least_loaded"
+    ],
+    "timing": {
+      "torch_threads": 1,
+      "warmup_rounds": 20
+    }
+  },
+  "config_hash": "047aa0799bf7",
+  "cpu": "",
+  "experiment": "e3_zoo",
+  "finished_utc": "2026-12-18T18:14:30Z",
+  "git_commit": "unversioned",
+  "host": "lambdavector",
+  "notes": {
+    "log": "runs/lofo/eval/ba200/requests.csv"
+  },
+  "seeds": {
+    "base": 20261217,
+    "run": [
+      366064537,
+      793995683,
+      2109418960,
+      1020937465,
+      788413666
+    ]
+  },
+  "started_utc": "2026-12-18T18:08:29Z",
+  "versions": {
+    "networkx": "3.7",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "pyarrow": "absent",
+    "python": "3.14.4",
+    "scipy": "1.16.3",
+    "torch": "2.16.0+cpu",
+    "yaml": "6.0.3"
+  }
+}

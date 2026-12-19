@@ -1,0 +1,17 @@
+base: base.yaml
+experiment: e1_ceiling
+solvers:
+- name: shortest_path_delay
+  validate: false
+- name: bw_pruned_dijkstra
+  validate: true
+- widest_shortest
+- shortest_widest
+- name: yen_filter
+  k: 20
+- name: larac
+  max_iter: 32
+- name: random_masked_walk
+  seed: 0
+eval:
+  seeds: 3

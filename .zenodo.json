@@ -1,0 +1,42 @@
+{
+  "title": "Online QoS Routing Margin Decomposition: Simulator, Frozen Benchmarks, and Replication Archive",
+  "upload_type": "software",
+  "description": "Replication archive for 'Where the Margin Comes From in Online QoS Routing: Candidate Enumeration, Congestion-Aware Choice, and the Limits of Learned Path Selection' (Uludag et al., 2026). Includes the exact Pareto multi-constrained feasibility oracle, classical and congestion-aware routing baselines, edge-aware graph-attention Double-DQN implementation, six cleaned Internet Topology Zoo carrier networks with provenance, frozen evaluation set checksums, E1 and E8 benchmark outputs, 20 leave-one-graph-family-out (LOFO) trained model checkpoints with per-request logs, and figure-generation scripts. Supported in part by TUBITAK project 120E448.",
+  "creators": [
+    {
+      "name": "Uludag, Mehmed Kerem",
+      "affiliation": "Global Data Insights & Analytics, Ford Motor Company"
+    },
+    {
+      "name": "Karakus, Murat",
+      "affiliation": "Department of Software Engineering, Ankara University"
+    },
+    {
+      "name": "Guler, Evrim",
+      "affiliation": "Department of Computer Engineering, Bartin University"
+    },
+    {
+      "name": "Ayaz, Furkan",
+      "affiliation": "Department of Computer Engineering, Bartin University"
+    },
+    {
+      "name": "Nahrstedt, Klara",
+      "affiliation": "Siebel School of Computing and Data Science, University of Illinois at Urbana-Champaign"
+    },
+    {
+      "name": "Uludag, Suleyman",
+      "affiliation": "Department of Computer Science, University of Michigan-Flint"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "QoS routing",
+    "connection blocking",
+    "admission control",
+    "deep reinforcement learning",
+    "graph neural networks",
+    "software-defined networking",
+    "reproducibility",
+    "negative results"
+  ]
+}

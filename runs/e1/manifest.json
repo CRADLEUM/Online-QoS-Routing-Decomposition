@@ -1,0 +1,175 @@
+{
+  "argv": [
+    "simulator/scripts/run_e1.py",
+    "--config",
+    "simulator/configs/e1_ceiling.yaml",
+    "--set",
+    "eval.seeds=10",
+    "--out",
+    "simulator/runs/papera_final/e1_10seed"
+  ],
+  "config": {
+    "data": {
+      "bandwidth_range": [
+        0.0,
+        0.0
+      ],
+      "classes": [
+        {
+          "b_min": 2.0,
+          "d_max": 60.0,
+          "l_max": 0.01,
+          "name": "voice",
+          "weight": 1.0
+        },
+        {
+          "b_min": 20.0,
+          "d_max": 100.0,
+          "l_max": 0.02,
+          "name": "video",
+          "weight": 1.0
+        },
+        {
+          "b_min": 5.0,
+          "d_max": 150.0,
+          "l_max": 0.05,
+          "name": "besteffort",
+          "weight": 1.0
+        },
+        {
+          "b_min": 1.0,
+          "d_max": 40.0,
+          "l_max": 0.005,
+          "name": "control",
+          "weight": 1.0
+        }
+      ],
+      "link": {
+        "capacities": [
+          100.0,
+          400.0,
+          1000.0
+        ],
+        "delay_ms": [
+          1.0,
+          20.0
+        ],
+        "loss": [
+          0.0,
+          0.003
+        ]
+      },
+      "requests_per_topology": 240,
+      "seed": 20261217,
+      "splits": {
+        "test": [
+          {
+            "kind": "named",
+            "name": "usnet"
+          },
+          {
+            "kind": "waxman",
+            "n": 100,
+            "name": "wax100_test"
+          },
+          {
+            "kind": "barabasi_albert",
+            "m": 2,
+            "n": 100,
+            "name": "ba100_test"
+          }
+        ],
+        "train": [
+          {
+            "kind": "named",
+            "name": "nsfnet"
+          }
+        ],
+        "val": [
+          {
+            "beta": 0.3,
+            "kind": "waxman",
+            "n": 30,
+            "name": "wax30_val"
+          }
+        ]
+      }
+    },
+    "env": {
+      "delay_shaping": 0.05,
+      "max_hops": 32,
+      "reject_reward": -0.05,
+      "success_reward": 1.0,
+      "violation_penalty": -1.0
+    },
+    "eval": {
+      "bootstrap_resamples": 10000,
+      "confidence": 0.95,
+      "seeds": 10
+    },
+    "experiment": "e1_ceiling",
+    "solvers": [
+      {
+        "name": "shortest_path_delay",
+        "validate": false
+      },
+      {
+        "name": "bw_pruned_dijkstra",
+        "validate": true
+      },
+      "widest_shortest",
+      "shortest_widest",
+      {
+        "k": 20,
+        "name": "yen_filter"
+      },
+      {
+        "max_iter": 32,
+        "name": "larac"
+      },
+      {
+        "name": "random_masked_walk",
+        "seed": 0
+      }
+    ],
+    "timing": {
+      "torch_threads": 1,
+      "warmup_rounds": 20
+    }
+  },
+  "config_hash": "fb2baec1c2d3",
+  "cpu": "",
+  "experiment": "e1_ceiling",
+  "finished_utc": "2026-12-19T04:08:26Z",
+  "git_commit": "unversioned",
+  "host": "sandbox",
+  "notes": {
+    "log": "simulator/runs/papera_final/e1_10seed/requests.parquet"
+  },
+  "seeds": {
+    "base": 20261217,
+    "run": [
+      366064537,
+      793995683,
+      2109418960,
+      1020937465,
+      788413666,
+      995333016,
+      228454542,
+      1961955266,
+      1013023399,
+      741716518
+    ]
+  },
+  "started_utc": "2026-12-19T04:08:00Z",
+  "versions": {
+    "networkx": "absent",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "pyarrow": "23.0.1",
+    "python": "3.14.4",
+    "scipy": "1.16.3",
+    "torch": "absent",
+    "yaml": "6.0.3"
+  }
+}

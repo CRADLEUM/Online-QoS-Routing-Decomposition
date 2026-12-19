@@ -1,0 +1,17 @@
+base: e4_online.yaml
+experiment: equivcheck
+solvers:
+- name: yen_filter
+  k: 32
+- name: min_sum_util
+  k: 32
+  candidates: 8
+- name: min_max_util
+  k: 32
+  candidates: 8
+- name: max_bottleneck
+  k: 32
+  candidates: 8
+decompose: null
+eval:
+  seeds: 10

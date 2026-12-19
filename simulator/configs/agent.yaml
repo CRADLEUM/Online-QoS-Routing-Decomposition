@@ -1,0 +1,54 @@
+base: base.yaml
+experiment: agent_train
+data:
+  requests_per_topology: 2000
+  bandwidth_range:
+  - 10.0
+  - 100.0
+  poisson_load: 0.6
+  mean_duration: 60.0
+policy:
+  candidates: 8
+  use_residual: true
+  use_reject: true
+  use_graph_encoder: true
+  encoder:
+    width: 64
+    layers: 3
+    heads: 4
+    ffn_mult: 2
+    dropout: 0.0
+    use_edge_bias: true
+    use_global_attention: false
+    attention_kind: transformer
+train:
+  regime: online
+  trace_length: 64
+  loads:
+  - 0.3
+  - 0.6
+  - 1.0
+  - 1.5
+  - 2.0
+  updates_per_episode: 8
+  episodes: 20000
+  batch_size: 32
+  learning_rate: 0.0003
+  gamma: 0.95
+  target_period: 250
+  replay_capacity: 50000
+  warmup: 512
+  grad_clip: 1.0
+  epsilon_start: 1.0
+  epsilon_end: 0.05
+  epsilon_decay_steps: 120000
+  eval_every: 500
+  val_trace_length: 400
+  delay_shaping: 0.05
+  reject_penalty_feasible: 0.2
+  default_class_weight: 1.0
+  class_weight:
+    control: 1.5
+    voice: 1.25
+    video: 1.0
+    besteffort: 0.75

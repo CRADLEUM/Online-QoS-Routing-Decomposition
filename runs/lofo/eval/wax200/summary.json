@@ -1,0 +1,133 @@
+{
+  "blocking": {
+    "gtn_nsfnet": 0.1855,
+    "gtn_wax": 0.1715,
+    "gtn_ba": 0.157,
+    "yen_filter": 0.1745,
+    "min_sum_util": 0.15275,
+    "bw_pruned_dijkstra": 0.245,
+    "least_loaded": 0.282
+  },
+  "avoidable_blocking": {
+    "gtn_nsfnet": 0.006101281269066504,
+    "gtn_wax": 0.006594724220623501,
+    "gtn_ba": 0.008526903851808291,
+    "yen_filter": 0.004221954161640531,
+    "min_sum_util": 0.008194322505121452,
+    "bw_pruned_dijkstra": 0.09715994020926756,
+    "least_loaded": 0.1868629671574179
+  },
+  "best_baseline": "min_sum_util",
+  "load": 5.7,
+  "paired": {
+    "gtn_nsfnet": {
+      "admission_delta": -0.03275,
+      "low": -0.045,
+      "high": -0.021,
+      "excludes_zero": true,
+      "mcnemar_p": 1.1954381119747933e-17,
+      "mcnemar_b": 50,
+      "mcnemar_c": 181,
+      "holm": {
+        "p": 1.1954381119747933e-17,
+        "threshold": 0.012500000000000011,
+        "reject": true,
+        "rank": 3
+      }
+    },
+    "gtn_wax": {
+      "admission_delta": -0.01875,
+      "low": -0.027,
+      "high": -0.01025,
+      "excludes_zero": true,
+      "mcnemar_p": 1.026495276058574e-08,
+      "mcnemar_b": 46,
+      "mcnemar_c": 121,
+      "holm": {
+        "p": 1.026495276058574e-08,
+        "threshold": 0.025000000000000022,
+        "reject": true,
+        "rank": 5
+      }
+    },
+    "gtn_ba": {
+      "admission_delta": -0.00425,
+      "low": -0.01125,
+      "high": 0.002,
+      "excludes_zero": false,
+      "mcnemar_p": 0.13569712855072358,
+      "mcnemar_b": 49,
+      "mcnemar_c": 66,
+      "holm": {
+        "p": 0.13569712855072358,
+        "threshold": 0.050000000000000044,
+        "reject": false,
+        "rank": 6
+      }
+    },
+    "yen_filter": {
+      "admission_delta": -0.02175,
+      "low": -0.03125,
+      "high": -0.01275,
+      "excludes_zero": true,
+      "mcnemar_p": 2.0532682990164654e-10,
+      "mcnemar_b": 48,
+      "mcnemar_c": 135,
+      "holm": {
+        "p": 2.0532682990164654e-10,
+        "threshold": 0.01666666666666668,
+        "reject": true,
+        "rank": 4
+      }
+    },
+    "bw_pruned_dijkstra": {
+      "admission_delta": -0.09225,
+      "low": -0.1055,
+      "high": -0.0785,
+      "excludes_zero": true,
+      "mcnemar_p": 3.9638218740742294e-66,
+      "mcnemar_b": 45,
+      "mcnemar_c": 414,
+      "holm": {
+        "p": 3.9638218740742294e-66,
+        "threshold": 0.010000000000000009,
+        "reject": true,
+        "rank": 2
+      }
+    },
+    "least_loaded": {
+      "admission_delta": -0.12925,
+      "low": -0.14225,
+      "high": -0.11675,
+      "excludes_zero": true,
+      "mcnemar_p": 1.200625536805579e-94,
+      "mcnemar_b": 54,
+      "mcnemar_c": 571,
+      "holm": {
+        "p": 1.200625536805579e-94,
+        "threshold": 0.00833333333333334,
+        "reject": true,
+        "rank": 1
+      }
+    }
+  },
+  "decomposition": {
+    "reference": "bw_pruned_dijkstra",
+    "full": "gtn_nsfnet",
+    "control": "yen_filter",
+    "total": 0.0595,
+    "enumeration": 0.07050000000000001,
+    "policy": -0.01100000000000001,
+    "decomposable": true,
+    "enumeration_share": 1.1848739495798322,
+    "policy_share": -0.1848739495798321,
+    "enumeration_ci": [
+      0.05825,
+      0.0825
+    ],
+    "policy_ci": [
+      -0.021,
+      -0.00075
+    ]
+  }
+}

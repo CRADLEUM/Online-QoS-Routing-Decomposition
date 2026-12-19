@@ -1,0 +1,70 @@
+data:
+  seed: 20261217
+  link:
+    delay_ms:
+    - 1.0
+    - 20.0
+    capacities:
+    - 100.0
+    - 400.0
+    - 1000.0
+    loss:
+    - 0.0
+    - 0.003
+  classes:
+  - name: voice
+    d_max: 60.0
+    b_min: 2.0
+    l_max: 0.01
+    weight: 1.0
+  - name: video
+    d_max: 100.0
+    b_min: 20.0
+    l_max: 0.02
+    weight: 1.0
+  - name: besteffort
+    d_max: 150.0
+    b_min: 5.0
+    l_max: 0.05
+    weight: 1.0
+  - name: control
+    d_max: 40.0
+    b_min: 1.0
+    l_max: 0.005
+    weight: 1.0
+  requests_per_topology: 240
+  bandwidth_range:
+  - 0.0
+  - 0.0
+  splits:
+    train:
+    - kind: named
+      name: nsfnet
+    val:
+    - kind: waxman
+      n: 30
+      beta: 0.3
+      name: wax30_val
+    test:
+    - kind: named
+      name: usnet
+    - kind: waxman
+      n: 100
+      name: wax100_test
+    - kind: barabasi_albert
+      n: 100
+      m: 2
+      name: ba100_test
+eval:
+  seeds: 10
+  bootstrap_resamples: 10000
+  confidence: 0.95
+env:
+  success_reward: 1.0
+  violation_penalty: -1.0
+  reject_reward: -0.05
+  delay_shaping: 0.05
+  max_hops: 32
+timing:
+  torch_threads: 1
+  warmup_rounds: 20

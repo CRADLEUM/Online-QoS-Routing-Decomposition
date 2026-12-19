@@ -1,0 +1,87 @@
+{
+  "classes": [
+    {
+      "b_min": 2.0,
+      "d_max": 60.0,
+      "l_max": 0.01,
+      "name": "voice",
+      "weight": 1.0
+    },
+    {
+      "b_min": 20.0,
+      "d_max": 100.0,
+      "l_max": 0.02,
+      "name": "video",
+      "weight": 1.0
+    },
+    {
+      "b_min": 5.0,
+      "d_max": 150.0,
+      "l_max": 0.05,
+      "name": "besteffort",
+      "weight": 1.0
+    },
+    {
+      "b_min": 1.0,
+      "d_max": 40.0,
+      "l_max": 0.005,
+      "name": "control",
+      "weight": 1.0
+    }
+  ],
+  "requests_per_topology": 240,
+  "seed": 20261217,
+  "splits": {
+    "test": [
+      {
+        "family": "named",
+        "links": 43,
+        "mean_degree": 3.583,
+        "name": "usnet",
+        "nodes": 24,
+        "request_checksum": "4f35f5510523676a",
+        "requests": 240
+      },
+      {
+        "family": "waxman",
+        "links": 356,
+        "mean_degree": 7.12,
+        "name": "wax100_test",
+        "nodes": 100,
+        "request_checksum": "f4652d8b9324f76f",
+        "requests": 240
+      },
+      {
+        "family": "barabasi_albert",
+        "links": 196,
+        "mean_degree": 3.92,
+        "name": "ba100_test",
+        "nodes": 100,
+        "request_checksum": "cefd9e894f3a0702",
+        "requests": 240
+      }
+    ],
+    "train": [
+      {
+        "family": "named",
+        "links": 21,
+        "mean_degree": 3.0,
+        "name": "nsfnet",
+        "nodes": 14,
+        "request_checksum": "6c40a0c70470f33b",
+        "requests": 240
+      }
+    ],
+    "val": [
+      {
+        "family": "waxman",
+        "links": 49,
+        "mean_degree": 3.267,
+        "name": "wax30_val",
+        "nodes": 30,
+        "request_checksum": "71268632c9ec20b8",
+        "requests": 240
+      }
+    ]
+  }
+}
