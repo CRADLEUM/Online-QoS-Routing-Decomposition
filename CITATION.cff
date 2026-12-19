@@ -2,7 +2,8 @@ cff-version: 1.2.0
 message: "If you use this software or replication archive, please cite both this archive and the associated manuscript."
 title: "Online QoS Routing Margin Decomposition: Simulator, Frozen Benchmarks, and Replication Archive"
 type: software
-version: "1.0.0"
+version: "1.0.1"
+doi: "10.5281/zenodo.25405128"
 date-released: "2026-12-18"
 authors:
   - family-names: "Uludag"
