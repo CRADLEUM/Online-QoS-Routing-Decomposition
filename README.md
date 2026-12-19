@@ -6,8 +6,8 @@ Code, configurations, Topology Zoo carrier graphs, frozen evaluation checksums,
 trained leave-one-graph-family-out (LOFO) checkpoints, and derived logs for:
 
 > M. K. Uludag, M. Karakus, E. Guler, F. Ayaz, K. Nahrstedt, and S. Uludag,
-> **"Where the Margin Comes From in Online QoS Routing: Candidate Enumeration,
-> Congestion-Aware Choice, and the Limits of Learned Path Selection,"** 2026.
+> **"Decomposing Gains in DRL-Based Online QoS Routing: Candidate Enumeration,
+> Congestion-Aware Ranking, and Reward-Signal Collapse,"** 2026.
 
 Companion inter-domain study archive:
 [`CRADLEUM/InterDomain-QoS-Routing-Decomposition`](https://github.com/CRADLEUM/InterDomain-QoS-Routing-Decomposition)

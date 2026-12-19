@@ -1,7 +1,7 @@
 {
   "title": "Online QoS Routing Margin Decomposition: Simulator, Frozen Benchmarks, and Replication Archive",
   "upload_type": "software",
-  "description": "Replication archive for 'Where the Margin Comes From in Online QoS Routing: Candidate Enumeration, Congestion-Aware Choice, and the Limits of Learned Path Selection' (Uludag et al., 2026). Includes the exact Pareto multi-constrained feasibility oracle, classical and congestion-aware routing baselines, edge-aware graph-attention Double-DQN implementation, six cleaned Internet Topology Zoo carrier networks with provenance, frozen evaluation set checksums, E1 and E8 benchmark outputs, 20 leave-one-graph-family-out (LOFO) trained model checkpoints with per-request logs, and figure-generation scripts. Supported in part by TUBITAK project 120E448.",
+  "description": "Replication archive for 'Decomposing Gains in DRL-Based Online QoS Routing: Candidate Enumeration, Congestion-Aware Ranking, and Reward-Signal Collapse' (Uludag et al., 2026). Includes the exact Pareto multi-constrained feasibility oracle, classical and congestion-aware routing baselines, edge-aware graph-attention Double-DQN implementation, six cleaned Internet Topology Zoo carrier networks with provenance, frozen evaluation set checksums, E1 and E8 benchmark outputs, 20 leave-one-graph-family-out (LOFO) trained model checkpoints with per-request logs, and figure-generation scripts. Supported in part by TUBITAK project 120E448.",
   "creators": [
     {
       "name": "Uludag, Mehmed Kerem",
