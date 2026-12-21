@@ -1,0 +1,24 @@
+config hash : 48fa58cb97c0
+parameters  : 138372 (independent of |V| and |E|)
+loads       : [0.3, 0.6, 1.0, 1.5, 2.0]
+train       : ['train/nsfnet@L0.3', 'train/nsfnet@L0.6', 'train/nsfnet@L1', 'train/nsfnet@L1.5', 'train/nsfnet@L2']
+validate    : ['val/wax30_val@L0.3', 'val/wax30_val@L0.6', 'val/wax30_val@L1', 'val/wax30_val@L1.5', 'val/wax30_val@L2']
+ablations   : edge_bias=True global_attn=False kind=transformer residual=True reject=True encoder=True
+
+=== seed 0 (1461983257) -> runs/causal_control/control/seed0 ===
+  ep    500  eps=0.781  S/F=1.000  blocking=0.3245  <- best
+  ep   1000  eps=0.563  S/F=1.000  blocking=0.3295
+  ep   1500  eps=0.345  S/F=1.000  blocking=0.3295
+  ep   2000  eps=0.128  S/F=1.000  blocking=0.3265
+  ep   2500  eps=0.050  S/F=1.000  blocking=0.3260
+  ep   3000  eps=0.050  S/F=1.000  blocking=0.3270
+  ep   3500  eps=0.050  S/F=1.000  blocking=0.3270
+  ep   4000  eps=0.050  S/F=1.000  blocking=0.3310
+  ep   4500  eps=0.050  S/F=1.000  blocking=0.3240  <- best
+  ep   5000  eps=0.050  S/F=1.000  blocking=0.3265
+  ep   5500  eps=0.050  S/F=1.000  blocking=0.3275
+  ep   6000  eps=0.050  S/F=1.000  blocking=0.3270
+
+wrote runs/causal_control/control/seed0/seeds.json
+
+Evaluate with:  --set "solvers=[{name: gtn, checkpoint: runs/causal_control/control/seed0/best.pt}]"

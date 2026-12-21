@@ -1,0 +1,17 @@
+load 0.3: treatment beats yen_filter on 10/10 seeds, beats min_sum_util on 1/10 seeds
+load 0.6: treatment beats yen_filter on 10/10 seeds, beats min_sum_util on 1/10 seeds
+method      bw_pruned_dijkstra  gtn_control  gtn_treatment  min_sum_util  yen_filter
+seed                                                                                
+228454542               0.2470       0.1930         0.1845        0.1660      0.2020
+366064537               0.2275       0.1910         0.1695        0.1620      0.1805
+741716518               0.2410       0.1920         0.1715        0.1645      0.1980
+788413666               0.2445       0.2010         0.1780        0.1805      0.1935
+793995683               0.2390       0.1905         0.1675        0.1575      0.1910
+995333016               0.2655       0.2000         0.1845        0.1830      0.2050
+1013023399              0.2510       0.1920         0.1830        0.1725      0.1955
+1020937465              0.2450       0.1910         0.1810        0.1750      0.1935
+1961955266              0.2225       0.1770         0.1650        0.1545      0.1720
+2109418960              0.2380       0.1880         0.1680        0.1605      0.1960
+load 1: treatment beats yen_filter on 10/10 seeds, beats min_sum_util on 1/10 seeds
+load 1.5: treatment beats yen_filter on 9/10 seeds, beats min_sum_util on 2/10 seeds
+load 2: treatment beats yen_filter on 10/10 seeds, beats min_sum_util on 4/10 seeds

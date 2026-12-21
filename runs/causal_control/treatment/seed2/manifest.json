@@ -1,0 +1,218 @@
+{
+  "argv": [
+    "scripts/train_agent.py",
+    "--config",
+    "configs/agent.yaml",
+    "--out",
+    "runs/causal_control/treatment/seed2",
+    "--seeds",
+    "1",
+    "--seed-index",
+    "2",
+    "--set",
+    "train.episodes=6000",
+    "--set",
+    "train.credit_blocked_arrivals=true",
+    "--set",
+    "train.pressure_shaping=0.13",
+    "--set",
+    "train.burn_in_seconds=120"
+  ],
+  "config": {
+    "data": {
+      "bandwidth_range": [
+        10.0,
+        100.0
+      ],
+      "classes": [
+        {
+          "b_min": 2.0,
+          "d_max": 60.0,
+          "l_max": 0.01,
+          "name": "voice",
+          "weight": 1.0
+        },
+        {
+          "b_min": 20.0,
+          "d_max": 100.0,
+          "l_max": 0.02,
+          "name": "video",
+          "weight": 1.0
+        },
+        {
+          "b_min": 5.0,
+          "d_max": 150.0,
+          "l_max": 0.05,
+          "name": "besteffort",
+          "weight": 1.0
+        },
+        {
+          "b_min": 1.0,
+          "d_max": 40.0,
+          "l_max": 0.005,
+          "name": "control",
+          "weight": 1.0
+        }
+      ],
+      "link": {
+        "capacities": [
+          100.0,
+          400.0,
+          1000.0
+        ],
+        "delay_ms": [
+          1.0,
+          20.0
+        ],
+        "loss": [
+          0.0,
+          0.003
+        ]
+      },
+      "mean_duration": 60.0,
+      "poisson_load": 0.6,
+      "requests_per_topology": 2000,
+      "seed": 20261217,
+      "splits": {
+        "test": [
+          {
+            "kind": "named",
+            "name": "usnet"
+          },
+          {
+            "kind": "waxman",
+            "n": 100,
+            "name": "wax100_test"
+          },
+          {
+            "kind": "barabasi_albert",
+            "m": 2,
+            "n": 100,
+            "name": "ba100_test"
+          }
+        ],
+        "train": [
+          {
+            "kind": "named",
+            "name": "nsfnet"
+          }
+        ],
+        "val": [
+          {
+            "beta": 0.3,
+            "kind": "waxman",
+            "n": 30,
+            "name": "wax30_val"
+          }
+        ]
+      }
+    },
+    "env": {
+      "delay_shaping": 0.05,
+      "max_hops": 32,
+      "reject_reward": -0.05,
+      "success_reward": 1.0,
+      "violation_penalty": -1.0
+    },
+    "eval": {
+      "bootstrap_resamples": 10000,
+      "confidence": 0.95,
+      "seeds": 10
+    },
+    "experiment": "agent_train",
+    "policy": {
+      "candidates": 8,
+      "encoder": {
+        "attention_kind": "transformer",
+        "dropout": 0.0,
+        "ffn_mult": 2,
+        "heads": 4,
+        "layers": 3,
+        "use_edge_bias": true,
+        "use_global_attention": false,
+        "width": 64
+      },
+      "use_graph_encoder": true,
+      "use_reject": true,
+      "use_residual": true
+    },
+    "timing": {
+      "torch_threads": 1,
+      "warmup_rounds": 20
+    },
+    "train": {
+      "batch_size": 32,
+      "burn_in_seconds": 120,
+      "class_weight": {
+        "besteffort": 0.75,
+        "control": 1.5,
+        "video": 1.0,
+        "voice": 1.25
+      },
+      "credit_blocked_arrivals": true,
+      "default_class_weight": 1.0,
+      "delay_shaping": 0.05,
+      "episodes": 6000,
+      "epsilon_decay_steps": 120000,
+      "epsilon_end": 0.05,
+      "epsilon_start": 1.0,
+      "eval_every": 500,
+      "gamma": 0.95,
+      "grad_clip": 1.0,
+      "learning_rate": 0.0003,
+      "loads": [
+        0.3,
+        0.6,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "pressure_shaping": 0.13,
+      "regime": "online",
+      "reject_penalty_feasible": 0.2,
+      "replay_capacity": 50000,
+      "target_period": 250,
+      "trace_length": 64,
+      "updates_per_episode": 8,
+      "val_trace_length": 400,
+      "warmup": 512
+    }
+  },
+  "config_hash": "369b63e4986f",
+  "cpu": "",
+  "experiment": "agent_train",
+  "finished_utc": "2026-12-20T23:15:42Z",
+  "git_commit": "unversioned",
+  "host": "workstation",
+  "notes": {
+    "best_checkpoint": "runs/causal_control/treatment/seed2/best.pt",
+    "final": {
+      "F/N": 0.714,
+      "S/F": 0.9950980392156863,
+      "S/N": 0.7105,
+      "blocking": 0.2895,
+      "episode": 6000,
+      "epsilon": 0.05,
+      "loss": 0.216287,
+      "n": 2000,
+      "seconds": 22566.1,
+      "steps": 295943,
+      "updates": 47928
+    }
+  },
+  "seeds": {
+    "base": 20261217,
+    "train": 1773157982
+  },
+  "started_utc": "2026-12-20T16:59:35Z",
+  "versions": {
+    "networkx": "3.7",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "pyarrow": "23.0.1",
+    "python": "3.14.4",
+    "scipy": "1.16.3",
+    "torch": "2.16.0+cpu",
+    "yaml": "6.0.3"
+  }
+}

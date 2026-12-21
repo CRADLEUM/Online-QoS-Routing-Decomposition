@@ -1,0 +1,51 @@
+config hash : 186840a5c6d1
+offered load: 0.6 req/s, mean holding 60.0 s
+methods     : yen_filter, min_sum_util, bw_pruned_dijkstra, gtn_treatment, gtn_control
+seeds       : 10
+
+
+log         : runs/causal_control/eval/load_0.6/requests.parquet
+
+method                  blocking   vs best   avoidable
+------------------------------------------------------
+min_sum_util              0.1676      best      0.0000
+gtn_treatment             0.1752     +4.6%      0.0008
+gtn_control               0.1915    +14.3%      0.0000
+yen_filter                0.1927    +15.0%      0.0000
+bw_pruned_dijkstra        0.2421    +44.5%      0.0760
+
+blocking: share of all offered requests not admitted (common denominator).
+avoidable: among those the oracle called feasible on arrival -- a diagnostic;
+           its denominator is method-dependent, so do not rank on it.
+
+Paired against the best baseline (min_sum_util), common random numbers:
+  yen_filter             admission -0.0251 [-0.0316, -0.0189] (95%, 10 seeds, 20000 items)  SIGNIFICANT
+                         McNemar b=476 c=978 p=1.973e-39 (chi2(1), continuity-corrected)
+  bw_pruned_dijkstra     admission -0.0745 [-0.0808, -0.0683] (95%, 10 seeds, 20000 items)  SIGNIFICANT
+                         McNemar b=467 c=1957 p=6.401e-201 (chi2(1), continuity-corrected)
+  gtn_treatment          admission -0.0076 [-0.0124, -0.0030] (95%, 10 seeds, 20000 items)  SIGNIFICANT
+                         McNemar b=538 c=691 p=1.452e-05 (chi2(1), continuity-corrected)
+  gtn_control            admission -0.0239 [-0.0290, -0.0191] (95%, 10 seeds, 20000 items)  SIGNIFICANT
+                         McNemar b=452 c=931 p=8.235e-38 (chi2(1), continuity-corrected)
+
+Holm-corrected across the family:
+  bw_pruned_dijkstra     p=6.401e-201 <= 0.0125? reject H0
+  yen_filter             p=1.973e-39 <= 0.01667? reject H0
+  gtn_control            p=8.235e-38 <= 0.025? reject H0
+  gtn_treatment          p=1.452e-05 <= 0.05? reject H0
+
+================================================================
+Margin decomposition at load 0.6, against bw_pruned_dijkstra
+term                                   delta     share
+------------------------------------------------------
+total (gtn_treatment)                 0.0669    100.0%
+  candidate enumeration (yen_filter)    0.0494     73.9%
+  the learned choice                  0.0175     26.1%
+
+  admission gained by enumeration alone : 0.0494 [0.0439, 0.0551] (95%, 10 seeds, 20000 items)
+  admission gained by the policy on top : 0.0175 [0.0120, 0.0231] (95%, 10 seeds, 20000 items)
+
+  verdict: MOST OF THE MARGIN IS CANDIDATE ENUMERATION, NOT LEARNING
+  -> Draft Section 6.2 fixes the consequence in advance: the honest
+     description is a candidate-generation result with a learned
+     tie-breaker, and the title, abstract and contributions change.

@@ -1,0 +1,437 @@
+{
+  "loads": {
+    "0.3": {
+      "blocking_10": {
+        "yen_filter": 0.12605,
+        "min_sum_util": 0.11060000000000003,
+        "bw_pruned_dijkstra": 0.20204999999999995,
+        "gtn_treatment": 0.11939999999999995
+      },
+      "blocking_ctrl5": {
+        "yen_filter": 0.12290000000000001,
+        "min_sum_util": 0.1059,
+        "bw_pruned_dijkstra": 0.19840000000000002,
+        "gtn_treatment": 0.11639999999999995,
+        "gtn_control": 0.13039999999999996
+      },
+      "choice_treatment": {
+        "delta": 0.00665,
+        "low": 0.00375,
+        "high": 0.0097,
+        "excludes_zero": true,
+        "n_seeds": 10,
+        "n_items": 20000
+      },
+      "treatment_vs_rule": {
+        "delta": -0.0088,
+        "low": -0.0122,
+        "high": -0.0052,
+        "excludes_zero": true,
+        "n_seeds": 10,
+        "n_items": 20000
+      },
+      "rule_vs_yen": {
+        "delta": 0.01545,
+        "low": 0.011948750000000011,
+        "high": 0.01885,
+        "excludes_zero": true,
+        "n_seeds": 10,
+        "n_items": 20000
+      },
+      "choice_control_5": {
+        "delta": -0.0075,
+        "low": -0.0124,
+        "high": -0.0027,
+        "excludes_zero": true,
+        "n_seeds": 5,
+        "n_items": 10000
+      },
+      "choice_treatment_5": {
+        "delta": 0.0065,
+        "low": 0.0027,
+        "high": 0.0102,
+        "excludes_zero": true,
+        "n_seeds": 5,
+        "n_items": 10000
+      },
+      "treatment_vs_control_5": {
+        "delta": 0.014,
+        "low": 0.0094,
+        "high": 0.0185,
+        "excludes_zero": true,
+        "n_seeds": 5,
+        "n_items": 10000
+      }
+    },
+    "0.6": {
+      "blocking_10": {
+        "yen_filter": 0.19269999999999998,
+        "min_sum_util": 0.16759999999999997,
+        "bw_pruned_dijkstra": 0.24209999999999998,
+        "gtn_treatment": 0.17525000000000002
+      },
+      "blocking_ctrl5": {
+        "yen_filter": 0.19089999999999996,
+        "min_sum_util": 0.16710000000000003,
+        "bw_pruned_dijkstra": 0.2388,
+        "gtn_treatment": 0.17279999999999995,
+        "gtn_control": 0.19230000000000003
+      },
+      "choice_treatment": {
+        "delta": 0.01745,
+        "low": 0.01195,
+        "high": 0.02295,
+        "excludes_zero": true,
+        "n_seeds": 10,
+        "n_items": 20000
+      },
+      "treatment_vs_rule": {
+        "delta": -0.00765,
+        "low": -0.01235,
+        "high": -0.00285,
+        "excludes_zero": true,
+        "n_seeds": 10,
+        "n_items": 20000
+      },
+      "rule_vs_yen": {
+        "delta": 0.0251,
+        "low": 0.0189,
+        "high": 0.0315,
+        "excludes_zero": true,
+        "n_seeds": 10,
+        "n_items": 20000
+      },
+      "choice_control_5": {
+        "delta": -0.0014,
+        "low": -0.0092,
+        "high": 0.0066,
+        "excludes_zero": false,
+        "n_seeds": 5,
+        "n_items": 10000
+      },
+      "choice_treatment_5": {
+        "delta": 0.0181,
+        "low": 0.010397500000000021,
+        "high": 0.0261,
+        "excludes_zero": true,
+        "n_seeds": 5,
+        "n_items": 10000
+      },
+      "treatment_vs_control_5": {
+        "delta": 0.0195,
+        "low": 0.012597500000000022,
+        "high": 0.026,
+        "excludes_zero": true,
+        "n_seeds": 5,
+        "n_items": 10000
+      }
+    },
+    "1": {
+      "blocking_10": {
+        "yen_filter": 0.28195000000000003,
+        "min_sum_util": 0.25680000000000003,
+        "bw_pruned_dijkstra": 0.31415000000000004,
+        "gtn_treatment": 0.26180000000000003
+      },
+      "blocking_ctrl5": {
+        "yen_filter": 0.2794,
+        "min_sum_util": 0.25739999999999996,
+        "bw_pruned_dijkstra": 0.3124,
+        "gtn_treatment": 0.26070000000000004,
+        "gtn_control": 0.278
+      },
+      "choice_treatment": {
+        "delta": 0.02015,
+        "low": 0.01385,
+        "high": 0.0265,
+        "excludes_zero": true,
+        "n_seeds": 10,
+        "n_items": 20000
+      },
+      "treatment_vs_rule": {
+        "delta": -0.005,
+        "low": -0.0106,
+        "high": 0.0007,
+        "excludes_zero": false,
+        "n_seeds": 10,
+        "n_items": 20000
+      },
+      "rule_vs_yen": {
+        "delta": 0.02515,
+        "low": 0.0185,
+        "high": 0.0319,
+        "excludes_zero": true,
+        "n_seeds": 10,
+        "n_items": 20000
+      },
+      "choice_control_5": {
+        "delta": 0.0014,
+        "low": -0.0093,
+        "high": 0.011702499999999965,
+        "excludes_zero": false,
+        "n_seeds": 5,
+        "n_items": 10000
+      },
+      "choice_treatment_5": {
+        "delta": 0.0187,
+        "low": 0.0088,
+        "high": 0.0288,
+        "excludes_zero": true,
+        "n_seeds": 5,
+        "n_items": 10000
+      },
+      "treatment_vs_control_5": {
+        "delta": 0.0173,
+        "low": 0.0067,
+        "high": 0.0277,
+        "excludes_zero": true,
+        "n_seeds": 5,
+        "n_items": 10000
+      }
+    },
+    "1.5": {
+      "blocking_10": {
+        "yen_filter": 0.36534999999999995,
+        "min_sum_util": 0.33325000000000005,
+        "bw_pruned_dijkstra": 0.384,
+        "gtn_treatment": 0.344
+      },
+      "blocking_ctrl5": {
+        "yen_filter": 0.36240000000000006,
+        "min_sum_util": 0.33140000000000003,
+        "bw_pruned_dijkstra": 0.38049999999999995,
+        "gtn_treatment": 0.3457,
+        "gtn_control": 0.35919999999999996
+      },
+      "choice_treatment": {
+        "delta": 0.02135,
+        "low": 0.011698750000000011,
+        "high": 0.0304,
+        "excludes_zero": true,
+        "n_seeds": 10,
+        "n_items": 20000
+      },
+      "treatment_vs_rule": {
+        "delta": -0.01075,
+        "low": -0.0202,
+        "high": -0.00235,
+        "excludes_zero": true,
+        "n_seeds": 10,
+        "n_items": 20000
+      },
+      "rule_vs_yen": {
+        "delta": 0.0321,
+        "low": 0.02385,
+        "high": 0.04,
+        "excludes_zero": true,
+        "n_seeds": 10,
+        "n_items": 20000
+      },
+      "choice_control_5": {
+        "delta": 0.0032,
+        "low": -0.005602499999999978,
+        "high": 0.0123,
+        "excludes_zero": false,
+        "n_seeds": 5,
+        "n_items": 10000
+      },
+      "choice_treatment_5": {
+        "delta": 0.0167,
+        "low": 0.0028,
+        "high": 0.030502499999999964,
+        "excludes_zero": true,
+        "n_seeds": 5,
+        "n_items": 10000
+      },
+      "treatment_vs_control_5": {
+        "delta": 0.0135,
+        "low": 0.0021,
+        "high": 0.0247,
+        "excludes_zero": true,
+        "n_seeds": 5,
+        "n_items": 10000
+      }
+    },
+    "2": {
+      "blocking_10": {
+        "yen_filter": 0.41879999999999995,
+        "min_sum_util": 0.395,
+        "bw_pruned_dijkstra": 0.43520000000000003,
+        "gtn_treatment": 0.39715
+      },
+      "blocking_ctrl5": {
+        "yen_filter": 0.41259999999999997,
+        "min_sum_util": 0.39359999999999995,
+        "bw_pruned_dijkstra": 0.4306,
+        "gtn_treatment": 0.39349999999999996,
+        "gtn_control": 0.41200000000000003
+      },
+      "choice_treatment": {
+        "delta": 0.02165,
+        "low": 0.0138,
+        "high": 0.02935,
+        "excludes_zero": true,
+        "n_seeds": 10,
+        "n_items": 20000
+      },
+      "treatment_vs_rule": {
+        "delta": -0.00215,
+        "low": -0.0084,
+        "high": 0.00385,
+        "excludes_zero": false,
+        "n_seeds": 10,
+        "n_items": 20000
+      },
+      "rule_vs_yen": {
+        "delta": 0.0238,
+        "low": 0.0153,
+        "high": 0.0325,
+        "excludes_zero": true,
+        "n_seeds": 10,
+        "n_items": 20000
+      },
+      "choice_control_5": {
+        "delta": 0.0006,
+        "low": -0.0114,
+        "high": 0.0122,
+        "excludes_zero": false,
+        "n_seeds": 5,
+        "n_items": 10000
+      },
+      "choice_treatment_5": {
+        "delta": 0.0191,
+        "low": 0.0077,
+        "high": 0.0306,
+        "excludes_zero": true,
+        "n_seeds": 5,
+        "n_items": 10000
+      },
+      "treatment_vs_control_5": {
+        "delta": 0.0185,
+        "low": 0.0102,
+        "high": 0.0269,
+        "excludes_zero": true,
+        "n_seeds": 5,
+        "n_items": 10000
+      }
+    }
+  },
+  "primary": {
+    "load": 0.6,
+    "delta": 0.01745,
+    "low": 0.01195,
+    "high": 0.02295,
+    "excludes_zero": true,
+    "n_seeds": 10,
+    "n_items": 20000,
+    "supported": true
+  },
+  "training": {
+    "treatment": {
+      "episodes": [
+        500,
+        1000,
+        1500,
+        2000,
+        2500,
+        3000,
+        3500,
+        4000,
+        4500,
+        5000,
+        5500,
+        6000
+      ],
+      "mean": [
+        0.30835,
+        0.3071,
+        0.3017500000000001,
+        0.29514999999999997,
+        0.29855,
+        0.2915,
+        0.29,
+        0.29369999999999996,
+        0.29544999999999993,
+        0.29185,
+        0.29399999999999993,
+        0.29235
+      ],
+      "sd": [
+        0.00481346491048227,
+        0.006526867548832287,
+        0.0060747656562025265,
+        0.0073788361021385,
+        0.013225501460772249,
+        0.00632016174195287,
+        0.006887992773257291,
+        0.006688298238964343,
+        0.005751569834015369,
+        0.003866163760398955,
+        0.004527692569068706,
+        0.00436558510778721
+      ],
+      "slope_per_episode": -2.6416083916084016e-06,
+      "r": -0.7825187000885568,
+      "p_slope": 0.0026247966951482194,
+      "first_to_last_mean": -0.015999999999999993,
+      "first_to_last_sd": 0.006928203230275492,
+      "p_t": 4.550147866516672e-05,
+      "p_wilcoxon": 0.001953125,
+      "seeds_worse": 0,
+      "n_seeds": 10
+    },
+    "control": {
+      "episodes": [
+        500,
+        1000,
+        1500,
+        2000,
+        2500,
+        3000,
+        3500,
+        4000,
+        4500,
+        5000,
+        5500,
+        6000
+      ],
+      "mean": [
+        0.3267,
+        0.32989999999999997,
+        0.3288,
+        0.32489999999999997,
+        0.32839999999999997,
+        0.3274,
+        0.32539999999999997,
+        0.3271,
+        0.3216,
+        0.3234,
+        0.3231,
+        0.324
+      ],
+      "sd": [
+        0.005227332015474045,
+        0.004114000486144862,
+        0.005772780958948629,
+        0.010973832511934931,
+        0.0038632887544163934,
+        0.010626617523934912,
+        0.0058885482081749395,
+        0.0028809720581775863,
+        0.0039591665789658476,
+        0.0067767986542319305,
+        0.002583602136552777,
+        0.004107919181288753
+      ],
+      "slope_per_episode": -1.0566433566433276e-06,
+      "r": -0.742351697099521,
+      "p_slope": 0.005691124854452691,
+      "first_to_last_mean": -0.0027000000000000136,
+      "first_to_last_sd": 0.006620045317065396,
+      "p_t": 0.41336842637119786,
+      "p_wilcoxon": 0.625,
+      "seeds_worse": 2,
+      "n_seeds": 5
+    }
+  }
+}

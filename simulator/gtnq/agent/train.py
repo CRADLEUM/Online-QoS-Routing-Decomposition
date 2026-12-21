@@ -54,6 +54,15 @@ class TrainConfig:
     val_trace_length: int = 400
 
 
+    credit_blocked_arrivals: bool = False
+
+
+    pressure_shaping: float = 0.0
+
+
+    burn_in_seconds: float = 0.0
+
+
 def reward_for(request: Request, path, graph, cfg: TrainConfig,
                oracle_feasible: bool) -> float:
 
@@ -63,7 +72,11 @@ def reward_for(request: Request, path, graph, cfg: TrainConfig,
     ev = evaluate_path(graph, path, request)
     if not ev.satisfied:
         return -w
-    return w - cfg.delay_shaping * (ev.delay / max(request.d_max, 1e-9))
+    r = w - cfg.delay_shaping * (ev.delay / max(request.d_max, 1e-9))
+    if cfg.pressure_shaping and request.bandwidth > 0:
+        free = graph.edge_attr[ev.rows, A_BW_FREE]
+        r -= cfg.pressure_shaping * float(np.sum(request.bandwidth / np.maximum(free, 1e-9)))
+    return r
 
 
 class Trainer:
@@ -97,6 +110,7 @@ class Trainer:
                               device=train_cfg.device, seed=train_cfg.seed)
         self._episode_index = {ep.key: ep for ep in train_episodes + val_episodes}
         self._scratch: dict[str, object] = {}
+        self._pristine: dict[str, tuple] = {}
         self._request_index = {
             ep.key: {r.idx: r for r in ep.requests}
             for ep in train_episodes + val_episodes}
@@ -144,6 +158,17 @@ class Trainer:
             residuals.append(res)
         return net.score_candidates(tensors, rows, residuals)
 
+    def _statically_feasible(self, episode: Episode, request: Request) -> bool:
+
+        cached = self._pristine.get(episode.key)
+        if cached is None:
+            g = episode.graph.copy()
+            g.reset_reservations()
+            cached = (g, g.adjacency())
+            self._pristine[episode.key] = cached
+        g, adj = cached
+        return bool(oracle_mod.solve_request(g, request, adj=adj).feasible)
+
 
     def collect(self) -> dict:
 
@@ -157,12 +182,41 @@ class Trainer:
         graph = episode.graph.copy()
         graph.reset_reservations()
         trace = sorted(episode.requests, key=lambda r: r.arrival)
-        if len(trace) > self.tcfg.trace_length:
+        burn: list[Request] = []
+        burn_s = float(self.tcfg.burn_in_seconds)
+        if burn_s > 0 and len(trace) > self.tcfg.trace_length:
+            t0 = trace[0].arrival + burn_s
+            lo = next((i for i, r in enumerate(trace) if r.arrival >= t0), 0)
+            hi = max(lo + 1, len(trace) - self.tcfg.trace_length)
+            start = int(self.rng.integers(lo, hi))
+            first = next(i for i, r in enumerate(trace)
+                         if r.arrival >= trace[start].arrival - burn_s)
+            burn = trace[first:start]
+            trace = trace[start:start + self.tcfg.trace_length]
+        elif len(trace) > self.tcfg.trace_length:
             start = int(self.rng.integers(0, len(trace) - self.tcfg.trace_length))
             trace = trace[start:start + self.tcfg.trace_length]
 
         holding: list[tuple[float, list[int], float]] = []
+
+        for request in burn:
+            now = request.arrival
+            keep = []
+            for release_at, rows, amount in holding:
+                if release_at <= now:
+                    graph.release(rows, amount)
+                else:
+                    keep.append((release_at, rows, amount))
+            holding = keep
+            paths = self.agent.candidate_paths(graph, request, graph.adjacency())
+            if paths:
+                ev = evaluate_path(graph, paths[0], request)
+                if ev.satisfied and request.bandwidth > 0:
+                    graph.reserve(ev.rows, request.bandwidth)
+                    holding.append((now + request.duration, ev.rows, request.bandwidth))
         pending: list[tuple[Transition, Request, tuple]] = []
+        credit: list[list[float]] = []
+        crediting = bool(self.tcfg.credit_blocked_arrivals)
         routed = rejected = 0
 
         for position, request in enumerate(trace):
@@ -180,6 +234,11 @@ class Trainer:
             verdict = oracle_mod.solve_request(graph, request, adj=adj)
 
             if not paths:
+                if crediting and credit:
+                    blocked = (-self.tcfg.reject_penalty_feasible
+                               if self._statically_feasible(episode, request) else 0.0)
+                    credit[-1][0] += (self.tcfg.gamma ** credit[-1][1]) * blocked
+                    credit[-1][1] += 1
                 continue
 
 
@@ -209,18 +268,26 @@ class Trainer:
                             tuple(tuple(p) for p in paths), action, reward,
                             done=(position == len(trace) - 1), residual=residual)
             pending.append((tr, request, tuple(tuple(p) for p in paths)))
+            credit.append([0.0, 1])
             self.steps += 1
 
 
         for i, (tr, _req, _paths) in enumerate(pending):
+            extra, gap = credit[i]
+            disc = (self.tcfg.gamma ** gap) if crediting else None
             if i + 1 < len(pending):
                 nxt_tr, nxt_req, nxt_paths = pending[i + 1]
                 tr = Transition(tr.episode_key, tr.request_idx, tr.candidate_paths,
-                                tr.action, tr.reward, done=False,
+                                tr.action, tr.reward + extra, done=False,
                                 next_request_idx=nxt_req.idx,
                                 next_candidate_paths=nxt_paths,
                                 residual=tr.residual,
-                                next_residual=nxt_tr.residual)
+                                next_residual=nxt_tr.residual,
+                                discount=disc)
+            elif crediting:
+                tr = Transition(tr.episode_key, tr.request_idx, tr.candidate_paths,
+                                tr.action, tr.reward + extra, done=True,
+                                residual=tr.residual)
             self.buffer.push(tr)
 
         return {"outcome": "trace", "routed": routed, "rejected": rejected,
@@ -297,7 +364,8 @@ class Trainer:
                                                   tr.next_candidate_paths,
                                                   residual=tr.next_residual)
                         best = int(torch.argmax(online_next).item())
-                        target = tr.reward + self.tcfg.gamma * target_next[best]
+                        g = self.tcfg.gamma if tr.discount is None else tr.discount
+                        target = tr.reward + g * target_next[best]
             losses.append(nn.functional.smooth_l1_loss(predicted, target.detach()))
 
         if not losses:

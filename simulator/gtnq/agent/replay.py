@@ -25,6 +25,9 @@ class Transition:
     next_residual: np.ndarray | None = None
 
 
+    discount: float | None = None
+
+
 class ReplayBuffer:
 
 

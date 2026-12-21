@@ -1,0 +1,383 @@
+{
+  "loads": {
+    "0.3": {
+      "blocking_5": {
+        "yen_filter": 0.12290000000000001,
+        "min_sum_util": 0.1059,
+        "bw_pruned_dijkstra": 0.19840000000000002,
+        "gtn_treatment": 0.11639999999999995,
+        "gtn_control": 0.13039999999999996,
+        "gtn_noshape": 0.12070000000000003
+      },
+      "A_yen_minus_noshape": {
+        "delta": 0.0022,
+        "low": -0.0056,
+        "high": 0.0088,
+        "positive": false,
+        "negative": false,
+        "n_seeds": 5,
+        "n_items": 10000
+      },
+      "S_noshape_minus_treatment": {
+        "delta": 0.0043,
+        "low": -0.0017,
+        "high": 0.0124,
+        "positive": false,
+        "negative": false,
+        "n_seeds": 5,
+        "n_items": 10000
+      },
+      "N_control_minus_noshape": {
+        "delta": 0.0097,
+        "low": 0.001,
+        "high": 0.017102499999999965,
+        "positive": true,
+        "negative": false,
+        "n_seeds": 5,
+        "n_items": 10000
+      },
+      "R_rule_minus_noshape": {
+        "delta": -0.0148,
+        "low": -0.023,
+        "high": -0.0084,
+        "positive": false,
+        "negative": true,
+        "n_seeds": 5,
+        "n_items": 10000
+      }
+    },
+    "0.6": {
+      "blocking_5": {
+        "yen_filter": 0.19089999999999996,
+        "min_sum_util": 0.16710000000000003,
+        "bw_pruned_dijkstra": 0.2388,
+        "gtn_treatment": 0.17279999999999995,
+        "gtn_control": 0.19230000000000003,
+        "gtn_noshape": 0.17920000000000003
+      },
+      "A_yen_minus_noshape": {
+        "delta": 0.0117,
+        "low": -0.0035,
+        "high": 0.0255,
+        "positive": false,
+        "negative": false,
+        "n_seeds": 5,
+        "n_items": 10000
+      },
+      "S_noshape_minus_treatment": {
+        "delta": 0.0064,
+        "low": -0.0025,
+        "high": 0.0174,
+        "positive": false,
+        "negative": false,
+        "n_seeds": 5,
+        "n_items": 10000
+      },
+      "N_control_minus_noshape": {
+        "delta": 0.0131,
+        "low": 0.0016,
+        "high": 0.0239,
+        "positive": true,
+        "negative": false,
+        "n_seeds": 5,
+        "n_items": 10000
+      },
+      "R_rule_minus_noshape": {
+        "delta": -0.0121,
+        "low": -0.024,
+        "high": -0.0023,
+        "positive": false,
+        "negative": true,
+        "n_seeds": 5,
+        "n_items": 10000
+      }
+    },
+    "1": {
+      "blocking_5": {
+        "yen_filter": 0.2794,
+        "min_sum_util": 0.25739999999999996,
+        "bw_pruned_dijkstra": 0.3124,
+        "gtn_treatment": 0.26070000000000004,
+        "gtn_control": 0.278,
+        "gtn_noshape": 0.25749999999999995
+      },
+      "A_yen_minus_noshape": {
+        "delta": 0.0219,
+        "low": 0.0125,
+        "high": 0.0313,
+        "positive": true,
+        "negative": false,
+        "n_seeds": 5,
+        "n_items": 10000
+      },
+      "S_noshape_minus_treatment": {
+        "delta": -0.0032,
+        "low": -0.011,
+        "high": 0.0045,
+        "positive": false,
+        "negative": false,
+        "n_seeds": 5,
+        "n_items": 10000
+      },
+      "N_control_minus_noshape": {
+        "delta": 0.0205,
+        "low": 0.0117,
+        "high": 0.0293,
+        "positive": true,
+        "negative": false,
+        "n_seeds": 5,
+        "n_items": 10000
+      },
+      "R_rule_minus_noshape": {
+        "delta": -0.0001,
+        "low": -0.007,
+        "high": 0.0067,
+        "positive": false,
+        "negative": false,
+        "n_seeds": 5,
+        "n_items": 10000
+      }
+    },
+    "1.5": {
+      "blocking_5": {
+        "yen_filter": 0.36240000000000006,
+        "min_sum_util": 0.33140000000000003,
+        "bw_pruned_dijkstra": 0.38049999999999995,
+        "gtn_treatment": 0.3457,
+        "gtn_control": 0.35919999999999996,
+        "gtn_noshape": 0.3397
+      },
+      "A_yen_minus_noshape": {
+        "delta": 0.0227,
+        "low": 0.014,
+        "high": 0.0312,
+        "positive": true,
+        "negative": false,
+        "n_seeds": 5,
+        "n_items": 10000
+      },
+      "S_noshape_minus_treatment": {
+        "delta": -0.006,
+        "low": -0.0187,
+        "high": 0.0061,
+        "positive": false,
+        "negative": false,
+        "n_seeds": 5,
+        "n_items": 10000
+      },
+      "N_control_minus_noshape": {
+        "delta": 0.0195,
+        "low": 0.011,
+        "high": 0.028,
+        "positive": true,
+        "negative": false,
+        "n_seeds": 5,
+        "n_items": 10000
+      },
+      "R_rule_minus_noshape": {
+        "delta": -0.0083,
+        "low": -0.019102499999999977,
+        "high": 0.0022024999999999636,
+        "positive": false,
+        "negative": false,
+        "n_seeds": 5,
+        "n_items": 10000
+      }
+    },
+    "2": {
+      "blocking_5": {
+        "yen_filter": 0.41259999999999997,
+        "min_sum_util": 0.39359999999999995,
+        "bw_pruned_dijkstra": 0.4306,
+        "gtn_treatment": 0.39349999999999996,
+        "gtn_control": 0.41200000000000003,
+        "gtn_noshape": 0.38880000000000003
+      },
+      "A_yen_minus_noshape": {
+        "delta": 0.0238,
+        "low": 0.0147,
+        "high": 0.0328,
+        "positive": true,
+        "negative": false,
+        "n_seeds": 5,
+        "n_items": 10000
+      },
+      "S_noshape_minus_treatment": {
+        "delta": -0.0047,
+        "low": -0.0142,
+        "high": 0.004402499999999964,
+        "positive": false,
+        "negative": false,
+        "n_seeds": 5,
+        "n_items": 10000
+      },
+      "N_control_minus_noshape": {
+        "delta": 0.0232,
+        "low": 0.0139,
+        "high": 0.0333,
+        "positive": true,
+        "negative": false,
+        "n_seeds": 5,
+        "n_items": 10000
+      },
+      "R_rule_minus_noshape": {
+        "delta": 0.0048,
+        "low": -0.0033,
+        "high": 0.013,
+        "positive": false,
+        "negative": false,
+        "n_seeds": 5,
+        "n_items": 10000
+      }
+    }
+  },
+  "reproduction": {
+    "0.3": {
+      "yen_filter": {
+        "old": 0.12605,
+        "new": 0.12605,
+        "match": true
+      },
+      "min_sum_util": {
+        "old": 0.11060000000000003,
+        "new": 0.11060000000000003,
+        "match": true
+      },
+      "gtn_treatment": {
+        "old": 0.11939999999999995,
+        "new": 0.11939999999999995,
+        "match": true
+      }
+    },
+    "0.6": {
+      "yen_filter": {
+        "old": 0.19269999999999998,
+        "new": 0.19269999999999998,
+        "match": true
+      },
+      "min_sum_util": {
+        "old": 0.16759999999999997,
+        "new": 0.16759999999999997,
+        "match": true
+      },
+      "gtn_treatment": {
+        "old": 0.17525000000000002,
+        "new": 0.17525000000000002,
+        "match": true
+      }
+    },
+    "1": {
+      "yen_filter": {
+        "old": 0.28195000000000003,
+        "new": 0.28195000000000003,
+        "match": true
+      },
+      "min_sum_util": {
+        "old": 0.25680000000000003,
+        "new": 0.25680000000000003,
+        "match": true
+      },
+      "gtn_treatment": {
+        "old": 0.26180000000000003,
+        "new": 0.26180000000000003,
+        "match": true
+      }
+    },
+    "1.5": {
+      "yen_filter": {
+        "old": 0.36534999999999995,
+        "new": 0.36534999999999995,
+        "match": true
+      },
+      "min_sum_util": {
+        "old": 0.33325000000000005,
+        "new": 0.33325000000000005,
+        "match": true
+      },
+      "gtn_treatment": {
+        "old": 0.344,
+        "new": 0.344,
+        "match": true
+      }
+    },
+    "2": {
+      "yen_filter": {
+        "old": 0.41879999999999995,
+        "new": 0.41879999999999995,
+        "match": true
+      },
+      "min_sum_util": {
+        "old": 0.395,
+        "new": 0.395,
+        "match": true
+      },
+      "gtn_treatment": {
+        "old": 0.39715,
+        "new": 0.39715,
+        "match": true
+      }
+    }
+  },
+  "reproduction_ok": true,
+  "primary": {
+    "load": 0.6,
+    "A": {
+      "delta": 0.0117,
+      "low": -0.0035,
+      "high": 0.0255,
+      "positive": false,
+      "negative": false,
+      "n_seeds": 5,
+      "n_items": 10000
+    },
+    "S": {
+      "delta": 0.0064,
+      "low": -0.0025,
+      "high": 0.0174,
+      "positive": false,
+      "negative": false,
+      "n_seeds": 5,
+      "n_items": 10000
+    },
+    "case": 4,
+    "reading": "Inconclusive: report the bundle only; the ablation could not separate the parts."
+  },
+  "training": {
+    "noshape": {
+      "episodes": [
+        500,
+        1000,
+        1500,
+        2000,
+        2500,
+        3000,
+        3500,
+        4000,
+        4500,
+        5000,
+        5500,
+        6000
+      ],
+      "mean": [
+        0.32649999999999996,
+        0.325,
+        0.32910000000000006,
+        0.3202,
+        0.3122,
+        0.3085,
+        0.29990000000000006,
+        0.2953,
+        0.30630000000000007,
+        0.29430000000000006,
+        0.29090000000000005,
+        0.2897
+      ],
+      "slope_per_episode": -7.581118881118859e-06,
+      "p_slope": 2.8195496125735826e-06,
+      "first_to_last_mean": -0.036799999999999944,
+      "p_wilcoxon": 0.0625,
+      "seeds_worse": 0,
+      "n_seeds": 5
+    }
+  }
+}

@@ -1,0 +1,24 @@
+treatment seed2 exit 0 22576s
+treatment seed4 exit 0 22676s
+treatment seed0 exit 0 22780s
+treatment seed3 exit 0 22862s
+treatment seed7 exit 0 22871s
+treatment seed6 exit 0 23018s
+treatment seed1 exit 0 23029s
+treatment seed5 exit 0 23222s
+treatment seed8 exit 0 21210s
+treatment seed9 exit 0 21254s
+control seed1 exit 0 21243s
+control seed0 exit 0 21343s
+control seed2 exit 0 21289s
+control seed4 exit 0 21206s
+control seed3 exit 0 21328s
+ALL_DONE Mon Dec 21 12:18:39 AM EST 2026
+EVAL_DONE Mon Dec 21 12:25:40 AM EST 2026
+noshape seed3 exit 0 19359s
+noshape seed4 exit 0 19466s
+noshape seed1 exit 0 19476s
+noshape seed2 exit 0 19487s
+noshape seed0 exit 0 19526s
+ABL_ALL_DONE Mon Dec 21 10:34:01 AM EST 2026
+ABL_EVAL_DONE Mon Dec 21 10:44:55 AM EST 2026

@@ -1,0 +1,10 @@
+[
+  {
+    "seed_index": 1,
+    "seed": 2082408333,
+    "checkpoint": "runs/causal_control/noshape/seed1/best.pt",
+    "S/F": 1.0,
+    "blocking": 0.29900000000000004,
+    "episode": 6000
+  }
+]

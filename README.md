@@ -1,6 +1,6 @@
-# Online QoS Routing Margin Decomposition — Replication Archive
+# Online QoS Routing Margin Decomposition: Replication Archive
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25405128.svg)](https://doi.org/10.5281/zenodo.25405128)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25405090.svg)](https://doi.org/10.5281/zenodo.25405090)
 
 Code, configurations, Topology Zoo carrier graphs, frozen evaluation checksums,
 trained leave-one-graph-family-out (LOFO) checkpoints, and derived logs for:
@@ -36,6 +36,14 @@ Companion inter-domain study archive:
   while training on a three-graph family eliminates single-graph RL collapse
   without beating the one-line rule.
 
+- **Pre-registered retraining (v1.0.2):** Retraining with three changes to the
+  training signal makes the learned choice beat its own first candidate at every
+  load. The changes are credit for blocked arrivals, a 120 s burn-in and a
+  pressure term (`+0.0175` admission at load 0.6, 95% CI `[+0.0120, +0.0230]`,
+  10 seeds). It still does not beat the one-line rule. A pre-registered ablation
+  without the pressure term is inconclusive at load 0.6, so the gain is credited
+  to the three changes together. See `runs/causal_control/RESULTS.md`.
+
 ## Repository Layout
 
 ```text
@@ -52,6 +60,9 @@ runs/
   e8/            Exact Pareto search timing sweep across 9 topologies (24 to 754 nodes)
   lofo/          20 trained LOFO checkpoints (trainwax s0..s9, trainba s0..s9),
                  per-request CSV logs on wax200/ba200/Cogentco, and Holm statistics
+  causal_control/  Pre-registered retraining and ablation (v1.0.2): plans, hashes,
+                 20 evaluated checkpoints, training histories and logs, USNET
+                 per-request evaluation logs, analysis scripts and outputs
 ```
 
 ## Quick Verification (CPU only, no PyTorch required)
@@ -78,6 +89,39 @@ cd simulator
 python3 scripts/train_agent.py --config configs/e4_online.yaml --agent configs/agent.yaml --seed 0 --out runs/nsfnet/s0
 python3 scripts/run_e4.py --config configs/e4_online.yaml --checkpoints runs/nsfnet --out runs/e4
 ```
+
+### The Pre-Registered Retraining (v1.0.2, PyTorch required)
+
+The training options are `train.credit_blocked_arrivals`, `train.pressure_shaping`
+and `train.burn_in_seconds`. All three are off by default, which reproduces the
+original training exactly. The plans in `runs/causal_control/PREREGISTRATION.md`
+and `ABLATION_PREREGISTRATION.md` were written and hashed before training. Check
+them with:
+
+```bash
+cd runs/causal_control
+sha256sum -c logs/prereg.sha256
+```
+
+To recompute every reported number from the included per-request logs:
+
+```bash
+python runs/causal_control/analyse.py runs/causal_control
+python runs/causal_control/analyse_ablation.py runs/causal_control
+```
+
+`run_one.sh <arm> <seed>` (arms `treatment`, `control`, `noshape`),
+`eval_all.sh` and `eval_ablation.sh` rerun training and evaluation. They
+overwrite the archived outputs.
+
+Archive notes:
+- **Paths and host names.** In manifests and logs, absolute local paths were
+  replaced by repository-relative ones, and the host name by `workstation`.
+- **Stripped scripts.** As for the rest of the code, comments and docstrings were
+  removed from the scripts. `analyse_ablation.py` therefore differs from its
+  pre-launch hash in `logs/ablation_prereg.sha256`, but its syntax tree is
+  identical to the hashed file. The two plan files are byte-identical to their
+  hashed versions.
 
 ## Acknowledgements
 

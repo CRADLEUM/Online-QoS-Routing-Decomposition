@@ -1,0 +1,99 @@
+{
+  "blocking": {
+    "yen_filter": 0.1927,
+    "min_sum_util": 0.1676,
+    "bw_pruned_dijkstra": 0.2421,
+    "gtn_treatment": 0.17525,
+    "gtn_control": 0.19155
+  },
+  "avoidable_blocking": {
+    "yen_filter": 0.0,
+    "min_sum_util": 0.0,
+    "bw_pruned_dijkstra": 0.07601341054556537,
+    "gtn_treatment": 0.0007874969711654955,
+    "gtn_control": 0.0
+  },
+  "best_baseline": "min_sum_util",
+  "load": 0.6,
+  "paired": {
+    "yen_filter": {
+      "admission_delta": -0.0251,
+      "low": -0.03155,
+      "high": -0.0189,
+      "excludes_zero": true,
+      "mcnemar_p": 1.9734539848860152e-39,
+      "mcnemar_b": 476,
+      "mcnemar_c": 978,
+      "holm": {
+        "p": 1.9734539848860152e-39,
+        "threshold": 0.01666666666666668,
+        "reject": true,
+        "rank": 2
+      }
+    },
+    "bw_pruned_dijkstra": {
+      "admission_delta": -0.0745,
+      "low": -0.08075125,
+      "high": -0.0683,
+      "excludes_zero": true,
+      "mcnemar_p": 6.4013582777726825e-201,
+      "mcnemar_b": 467,
+      "mcnemar_c": 1957,
+      "holm": {
+        "p": 6.4013582777726825e-201,
+        "threshold": 0.012500000000000011,
+        "reject": true,
+        "rank": 1
+      }
+    },
+    "gtn_treatment": {
+      "admission_delta": -0.00765,
+      "low": -0.01245,
+      "high": -0.003,
+      "excludes_zero": true,
+      "mcnemar_p": 1.4524146182107455e-05,
+      "mcnemar_b": 538,
+      "mcnemar_c": 691,
+      "holm": {
+        "p": 1.4524146182107455e-05,
+        "threshold": 0.050000000000000044,
+        "reject": true,
+        "rank": 4
+      }
+    },
+    "gtn_control": {
+      "admission_delta": -0.02395,
+      "low": -0.02895,
+      "high": -0.0191,
+      "excludes_zero": true,
+      "mcnemar_p": 8.23496932435673e-38,
+      "mcnemar_b": 452,
+      "mcnemar_c": 931,
+      "holm": {
+        "p": 8.23496932435673e-38,
+        "threshold": 0.025000000000000022,
+        "reject": true,
+        "rank": 3
+      }
+    }
+  },
+  "decomposition": {
+    "reference": "bw_pruned_dijkstra",
+    "full": "gtn_treatment",
+    "control": "yen_filter",
+    "total": 0.06685000000000002,
+    "enumeration": 0.0494,
+    "policy": 0.01745000000000002,
+    "decomposable": true,
+    "enumeration_share": 0.738967838444278,
+    "policy_share": 0.261032161555722,
+    "enumeration_ci": [
+      0.04385,
+      0.05505
+    ],
+    "policy_ci": [
+      0.01205,
+      0.02305
+    ]
+  }
+}

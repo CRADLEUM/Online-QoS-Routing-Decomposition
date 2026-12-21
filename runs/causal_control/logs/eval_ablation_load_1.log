@@ -1,0 +1,55 @@
+config hash : 398da1a84e9f
+offered load: 1.0 req/s, mean holding 60.0 s
+methods     : yen_filter, min_sum_util, bw_pruned_dijkstra, gtn_treatment, gtn_control, gtn_noshape
+seeds       : 10
+
+
+log         : runs/causal_control/eval_ablation/load_1/requests.parquet
+
+method                  blocking   vs best   avoidable
+------------------------------------------------------
+min_sum_util              0.2568      best      0.0000
+gtn_treatment             0.2618     +1.9%      0.0037
+gtn_noshape               0.2626     +2.3%      0.0204
+gtn_control               0.2783     +8.4%      0.0000
+yen_filter                0.2819     +9.8%      0.0000
+bw_pruned_dijkstra        0.3141    +22.3%      0.0577
+
+blocking: share of all offered requests not admitted (common denominator).
+avoidable: among those the oracle called feasible on arrival -- a diagnostic;
+           its denominator is method-dependent, so do not rank on it.
+
+Paired against the best baseline (min_sum_util), common random numbers:
+  yen_filter             admission -0.0251 [-0.0320, -0.0186] (95%, 10 seeds, 20000 items)  SIGNIFICANT
+                         McNemar b=978 c=1481 p=4.352e-24 (chi2(1), continuity-corrected)
+  bw_pruned_dijkstra     admission -0.0573 [-0.0656, -0.0490] (95%, 10 seeds, 20000 items)  SIGNIFICANT
+                         McNemar b=1003 c=2150 p=1.39e-92 (chi2(1), continuity-corrected)
+  gtn_treatment          admission -0.0050 [-0.0106, 0.0005] (95%, 10 seeds, 20000 items)  not significant
+                         McNemar b=1002 c=1102 p=0.0309 (chi2(1), continuity-corrected)
+  gtn_control            admission -0.0215 [-0.0276, -0.0156] (95%, 10 seeds, 20000 items)  SIGNIFICANT
+                         McNemar b=970 c=1401 p=1.039e-18 (chi2(1), continuity-corrected)
+  gtn_noshape            admission -0.0058 [-0.0122, 0.0004] (95%, 10 seeds, 20000 items)  not significant
+                         McNemar b=1092 c=1208 p=0.01649 (chi2(1), continuity-corrected)
+
+Holm-corrected across the family:
+  bw_pruned_dijkstra     p=1.39e-92 <= 0.01? reject H0
+  yen_filter             p=4.352e-24 <= 0.0125? reject H0
+  gtn_control            p=1.039e-18 <= 0.01667? reject H0
+  gtn_noshape            p=0.01649 <= 0.025? reject H0
+  gtn_treatment          p=0.0309 <= 0.05? reject H0
+
+================================================================
+Margin decomposition at load 1.0, against bw_pruned_dijkstra
+term                                   delta     share
+------------------------------------------------------
+total (gtn_treatment)                 0.0524    100.0%
+  candidate enumeration (yen_filter)    0.0322     61.5%
+  the learned choice                  0.0202     38.5%
+
+  admission gained by enumeration alone : 0.0322 [0.0259, 0.0386] (95%, 10 seeds, 20000 items)
+  admission gained by the policy on top : 0.0202 [0.0140, 0.0264] (95%, 10 seeds, 20000 items)
+
+  verdict: MOST OF THE MARGIN IS CANDIDATE ENUMERATION, NOT LEARNING
+  -> Draft Section 6.2 fixes the consequence in advance: the honest
+     description is a candidate-generation result with a learned
+     tie-breaker, and the title, abstract and contributions change.

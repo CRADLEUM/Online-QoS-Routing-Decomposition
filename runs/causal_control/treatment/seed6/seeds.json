@@ -1,0 +1,10 @@
+[
+  {
+    "seed_index": 6,
+    "seed": 1995824794,
+    "checkpoint": "runs/causal_control/treatment/seed6/best.pt",
+    "S/F": 0.9985734664764622,
+    "blocking": 0.30000000000000004,
+    "episode": 6000
+  }
+]

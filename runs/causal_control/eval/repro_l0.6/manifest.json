@@ -1,0 +1,164 @@
+{
+  "argv": [
+    "scripts/run_e4.py",
+    "--config",
+    "configs/e4_online.yaml",
+    "--out",
+    "runs/causal_control/eval/repro_l0.6",
+    "--quiet",
+    "--set",
+    "data.splits.test=[{kind: named, name: usnet}]",
+    "--set",
+    "solvers=[{name: yen_filter, k: 32}, {name: min_sum_util, k: 32, candidates: 8}, bw_pruned_dijkstra]",
+    "--set",
+    "decompose.full=min_sum_util"
+  ],
+  "config": {
+    "data": {
+      "bandwidth_range": [
+        10.0,
+        100.0
+      ],
+      "classes": [
+        {
+          "b_min": 2.0,
+          "d_max": 60.0,
+          "l_max": 0.01,
+          "name": "voice",
+          "weight": 1.0
+        },
+        {
+          "b_min": 20.0,
+          "d_max": 100.0,
+          "l_max": 0.02,
+          "name": "video",
+          "weight": 1.0
+        },
+        {
+          "b_min": 5.0,
+          "d_max": 150.0,
+          "l_max": 0.05,
+          "name": "besteffort",
+          "weight": 1.0
+        },
+        {
+          "b_min": 1.0,
+          "d_max": 40.0,
+          "l_max": 0.005,
+          "name": "control",
+          "weight": 1.0
+        }
+      ],
+      "link": {
+        "capacities": [
+          100.0,
+          400.0,
+          1000.0
+        ],
+        "delay_ms": [
+          1.0,
+          20.0
+        ],
+        "loss": [
+          0.0,
+          0.003
+        ]
+      },
+      "mean_duration": 60.0,
+      "poisson_load": 0.6,
+      "requests_per_topology": 2000,
+      "seed": 20261217,
+      "splits": {
+        "test": [
+          {
+            "kind": "named",
+            "name": "usnet"
+          }
+        ],
+        "train": [
+          {
+            "kind": "named",
+            "name": "nsfnet"
+          }
+        ],
+        "val": [
+          {
+            "beta": 0.3,
+            "kind": "waxman",
+            "n": 30,
+            "name": "wax30_val"
+          }
+        ]
+      }
+    },
+    "decompose": {
+      "baseline": "bw_pruned_dijkstra",
+      "control": "yen_filter",
+      "full": "min_sum_util"
+    },
+    "env": {
+      "delay_shaping": 0.05,
+      "max_hops": 32,
+      "reject_reward": -0.05,
+      "success_reward": 1.0,
+      "violation_penalty": -1.0
+    },
+    "eval": {
+      "bootstrap_resamples": 10000,
+      "confidence": 0.95,
+      "seeds": 10
+    },
+    "experiment": "e4_online",
+    "solvers": [
+      {
+        "k": 32,
+        "name": "yen_filter"
+      },
+      {
+        "candidates": 8,
+        "k": 32,
+        "name": "min_sum_util"
+      },
+      "bw_pruned_dijkstra"
+    ],
+    "timing": {
+      "torch_threads": 1,
+      "warmup_rounds": 20
+    }
+  },
+  "config_hash": "c497634cc6ca",
+  "cpu": "",
+  "experiment": "e4_online",
+  "finished_utc": "2026-12-20T17:03:20Z",
+  "git_commit": "unversioned",
+  "host": "workstation",
+  "notes": {
+    "log": "runs/causal_control/eval/repro_l0.6/requests.parquet"
+  },
+  "seeds": {
+    "base": 20261217,
+    "run": [
+      366064537,
+      793995683,
+      2109418960,
+      1020937465,
+      788413666,
+      995333016,
+      228454542,
+      1961955266,
+      1013023399,
+      741716518
+    ]
+  },
+  "started_utc": "2026-12-20T17:00:43Z",
+  "versions": {
+    "networkx": "absent",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "pyarrow": "23.0.1",
+    "python": "3.14.4",
+    "scipy": "1.16.3",
+    "torch": "absent",
+    "yaml": "6.0.3"
+  }
+}
