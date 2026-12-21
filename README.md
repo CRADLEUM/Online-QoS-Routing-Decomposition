@@ -9,10 +9,6 @@ trained leave-one-graph-family-out (LOFO) checkpoints, and derived logs for:
 > **"Decomposing Gains in DRL-Based Online QoS Routing: Candidate Enumeration,
 > Congestion-Aware Ranking, and Reward-Signal Collapse,"** 2026.
 
-Companion inter-domain study archive:
-[`CRADLEUM/InterDomain-QoS-Routing-Decomposition`](https://github.com/CRADLEUM/InterDomain-QoS-Routing-Decomposition)
-([DOI: 10.5281/zenodo.25405093](https://doi.org/10.5281/zenodo.25405093))
-
 ## Summary of Findings
 
 - **Single-request ceiling (E1):** Exact Pareto label-setting search solves the
