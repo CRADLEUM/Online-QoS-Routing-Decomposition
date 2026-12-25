@@ -1,0 +1,10 @@
+{
+ "tasks": 3340,
+ "verified": 3340,
+ "requests": 19651899,
+ "admitted": 14913225,
+ "causes": 1464729,
+ "failed": [],
+ "compared_with_earlier": 300,
+ "different_paths": 35523
+}

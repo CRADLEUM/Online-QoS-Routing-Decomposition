@@ -1,0 +1,17 @@
+config hash : 40ec87eb9f3c
+parameters  : 138372 (independent of |V| and |E|)
+loads       : [0.3, 0.6, 1.0, 1.5, 2.0]
+train       : ['train/lofo_ba30@L0.3', 'train/lofo_ba60@L0.3', 'train/lofo_ba100@L0.3', 'train/lofo_ba30@L0.6', 'train/lofo_ba60@L0.6', 'train/lofo_ba100@L0.6', 'train/lofo_ba30@L1', 'train/lofo_ba60@L1', 'train/lofo_ba100@L1', 'train/lofo_ba30@L1.5', 'train/lofo_ba60@L1.5', 'train/lofo_ba100@L1.5', 'train/lofo_ba30@L2', 'train/lofo_ba60@L2', 'train/lofo_ba100@L2']
+validate    : ['val/lofo_ba50v@L0.3', 'val/lofo_ba50v@L0.6', 'val/lofo_ba50v@L1', 'val/lofo_ba50v@L1.5', 'val/lofo_ba50v@L2']
+ablations   : edge_bias=True global_attn=False kind=transformer residual=True reject=True encoder=True
+
+=== seed 1 (2082408333) -> runs/lofo/trainba/s1 ===
+  ep    500  eps=0.770  S/F=1.000  blocking=0.1180  <- best
+  ep   1000  eps=0.542  S/F=1.000  blocking=0.1225
+  ep   1500  eps=0.314  S/F=1.000  blocking=0.1365
+  ep   2000  eps=0.085  S/F=1.000  blocking=0.1105  <- best
+  ep   2500  eps=0.050  S/F=1.000  blocking=0.1190
+  ep   3000  eps=0.050  S/F=1.000  blocking=0.1160
+  ep   3500  eps=0.050  S/F=1.000  blocking=0.1235
+  ep   4000  eps=0.050  S/F=1.000  blocking=0.1140
+  ep   4500  eps=0.050  S/F=1.000  blocking=0.1090  <- best

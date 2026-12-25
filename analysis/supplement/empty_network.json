@@ -1,0 +1,20 @@
+{
+ "source": "runs/e1/requests.parquet",
+ "total": 7200,
+ "feasible": 6829,
+ "satisfied": 6806,
+ "feasible_share": 0.9484722222222223,
+ "satisfied_given_feasible": 0.9966320105432713,
+ "seeds": 10,
+ "topologies": [
+  "ba100_test",
+  "usnet",
+  "wax100_test"
+ ],
+ "requests_per_topology_seed": [
+  240
+ ],
+ "bandwidth_values": [
+  0.0
+ ]
+}

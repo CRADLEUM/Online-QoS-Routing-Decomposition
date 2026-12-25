@@ -1,7 +1,7 @@
 {
-  "title": "Online QoS Routing Margin Decomposition: Simulator, Frozen Benchmarks, and Replication Archive",
+  "title": "Code and Data for \"Search Before Learning: What Limits Candidate-Path QoS Routing\"",
   "upload_type": "software",
-  "description": "Replication archive for 'Decomposing Gains in DRL-Based Online QoS Routing: Candidate Enumeration, Congestion-Aware Ranking, and Reward-Signal Collapse' (Uludag et al., 2026). Includes the exact Pareto multi-constrained feasibility oracle, classical and congestion-aware routing baselines, edge-aware graph-attention Double-DQN implementation, six cleaned Internet Topology Zoo carrier networks with provenance, frozen evaluation set checksums, E1 and E8 benchmark outputs, 20 leave-one-graph-family-out (LOFO) trained model checkpoints with per-request logs, figure-generation scripts, and (from v1.0.2) the pre-registered retraining experiment and its ablation: plans and hashes, 20 evaluated checkpoints, training histories, USNET per-request evaluation logs, and analysis scripts and outputs. Supported in part by TUBITAK project 120E448.",
+  "description": "<p>Code, request streams and complete logs for the paper \"Search Before Learning: What Limits Candidate-Path QoS Routing\" (Uludag et al., 2026).</p><p>The paper compares routers that choose from a short list of paths, by a simple rule or with a learned selector, with an exact search of the full network. This record has two files. The first holds the routing code, the settings, six cleaned carrier maps, the study protocol, the trained checkpoints, the evidence files and the programs that replay the runs and build the tables. The second, with <code>-logs</code> in its name, holds all request streams, the complete logs of the runs and the saved network states of the timing test. Both unpack into the same folder. The README explains how to check the results.</p><p>Versions 1.0.0 to 1.0.2 belong to an earlier version of this work with another title.</p><p>Supported in part by TUBITAK project 120E448.</p>",
   "creators": [
     {
       "name": "Uludag, Mehmed Kerem",
@@ -29,14 +29,24 @@
     }
   ],
   "license": "MIT",
+  "version": "2.0.0",
+  "publication_date": "2026-12-25",
+  "access_right": "open",
   "keywords": [
     "QoS routing",
-    "connection blocking",
-    "admission control",
+    "constrained shortest path",
+    "K shortest paths",
+    "flow blocking",
     "deep reinforcement learning",
     "graph neural networks",
     "software-defined networking",
-    "reproducibility",
-    "negative results"
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/CRADLEUM/Online-QoS-Routing-Decomposition/tree/v2.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
   ]
 }

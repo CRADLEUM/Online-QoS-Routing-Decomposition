@@ -184,7 +184,7 @@
   "experiment": "e3_zoo",
   "finished_utc": "2026-12-18T18:17:14Z",
   "git_commit": "unversioned",
-  "host": "lambdavector",
+  "host": "workstation",
   "notes": {
     "log": "runs/lofo/eval/cogentco/requests.csv"
   },

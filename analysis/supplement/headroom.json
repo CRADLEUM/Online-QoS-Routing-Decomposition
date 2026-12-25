@@ -1,0 +1,465 @@
+{
+ "contrasts_vs_first": {
+  "fewest_hops": {
+   "ci_high": 0.012300000000000002,
+   "ci_low": 0.00515,
+   "delta_admission": 0.00875,
+   "p_holm": 0.013671875,
+   "p_signflip_two_sided": 0.00390625,
+   "positive_seeds": 9,
+   "seed_differences": [
+    0.006,
+    0.014,
+    0.017,
+    0.002,
+    0.005,
+    0.0055,
+    0.0125,
+    -0.001,
+    0.0105,
+    0.016
+   ],
+   "zero_seeds": 0
+  },
+  "last": {
+   "ci_high": -0.047599999999999996,
+   "ci_low": -0.05605,
+   "delta_admission": -0.05145000000000001,
+   "p_holm": 0.013671875,
+   "p_signflip_two_sided": 0.001953125,
+   "positive_seeds": 0,
+   "seed_differences": [
+    -0.0625,
+    -0.0475,
+    -0.049,
+    -0.0525,
+    -0.048,
+    -0.0435,
+    -0.045,
+    -0.066,
+    -0.05,
+    -0.0505
+   ],
+   "zero_seeds": 0
+  },
+  "max_bottleneck": {
+   "ci_high": 0.02425,
+   "ci_low": 0.01725,
+   "delta_admission": 0.0206,
+   "p_holm": 0.013671875,
+   "p_signflip_two_sided": 0.001953125,
+   "positive_seeds": 10,
+   "seed_differences": [
+    0.0155,
+    0.0235,
+    0.0315,
+    0.0175,
+    0.017,
+    0.019,
+    0.026,
+    0.0135,
+    0.0155,
+    0.027
+   ],
+   "zero_seeds": 0
+  },
+  "min_max_pressure": {
+   "ci_high": 0.024,
+   "ci_low": 0.016599999999999997,
+   "delta_admission": 0.020050000000000005,
+   "p_holm": 0.013671875,
+   "p_signflip_two_sided": 0.001953125,
+   "positive_seeds": 10,
+   "seed_differences": [
+    0.0155,
+    0.019,
+    0.0315,
+    0.017,
+    0.015,
+    0.0185,
+    0.028,
+    0.0135,
+    0.0155,
+    0.027
+   ],
+   "zero_seeds": 0
+  },
+  "static_future_feasibility_preview": {
+   "ci_high": 0.0208,
+   "ci_low": 0.014600000000000002,
+   "delta_admission": 0.017650000000000002,
+   "p_holm": 0.013671875,
+   "p_signflip_two_sided": 0.001953125,
+   "positive_seeds": 10,
+   "seed_differences": [
+    0.015,
+    0.021,
+    0.025,
+    0.0125,
+    0.014,
+    0.024,
+    0.0185,
+    0.0125,
+    0.011,
+    0.023
+   ],
+   "zero_seeds": 0
+  },
+  "sum_pressure": {
+   "ci_high": 0.030200000000000005,
+   "ci_low": 0.0201,
+   "delta_admission": 0.0251,
+   "p_holm": 0.013671875,
+   "p_signflip_two_sided": 0.001953125,
+   "positive_seeds": 10,
+   "seed_differences": [
+    0.0185,
+    0.0335,
+    0.0355,
+    0.0185,
+    0.013,
+    0.022,
+    0.036,
+    0.0175,
+    0.023,
+    0.0335
+   ],
+   "zero_seeds": 0
+  },
+  "uniform": {
+   "ci_high": -0.0225,
+   "ci_low": -0.029800000000000004,
+   "delta_admission": -0.02615,
+   "p_holm": 0.013671875,
+   "p_signflip_two_sided": 0.001953125,
+   "positive_seeds": 0,
+   "seed_differences": [
+    -0.035,
+    -0.021,
+    -0.0185,
+    -0.0305,
+    -0.0265,
+    -0.0235,
+    -0.024,
+    -0.0315,
+    -0.0335,
+    -0.0175
+   ],
+   "zero_seeds": 0
+  }
+ },
+ "inference": {
+  "bootstrap_replicates": 200000,
+  "bootstrap_seed": 20261221,
+  "holm_family": "All non-first policies versus first at the single specified load.",
+  "signflip_assumption": "Sign exchangeability of paired seed differences; sensitivity test, not a distribution-free arbitrary-mean test.",
+  "unit": "whole paired seed trajectory"
+ },
+ "policies": {
+  "fewest_hops": {
+   "blocking": 0.18395,
+   "candidate_count_histogram": [
+    3679,
+    1741,
+    1278,
+    853,
+    768,
+    477,
+    422,
+    381,
+    10401
+   ],
+   "choice_index_counts": [
+    12596,
+    2138,
+    674,
+    577,
+    156,
+    86,
+    53,
+    41
+   ],
+   "n_seeds": 10,
+   "per_seed_blocking": [
+    0.1745,
+    0.17700000000000005,
+    0.17900000000000005,
+    0.1915,
+    0.1885,
+    0.1995,
+    0.1895,
+    0.17300000000000004,
+    0.18500000000000005,
+    0.18200000000000005
+   ],
+   "requests": 20000
+  },
+  "first": {
+   "blocking": 0.19269999999999998,
+   "candidate_count_histogram": [
+    3854,
+    1787,
+    1298,
+    854,
+    819,
+    511,
+    421,
+    372,
+    10084
+   ],
+   "choice_index_counts": [
+    16146,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "n_seeds": 10,
+   "per_seed_blocking": [
+    0.1805,
+    0.19099999999999995,
+    0.19599999999999995,
+    0.1935,
+    0.1935,
+    0.20499999999999996,
+    0.20199999999999996,
+    0.17200000000000004,
+    0.1955,
+    0.19799999999999995
+   ],
+   "requests": 20000
+  },
+  "last": {
+   "blocking": 0.24415000000000003,
+   "candidate_count_histogram": [
+    4883,
+    2175,
+    1416,
+    1023,
+    924,
+    468,
+    480,
+    370,
+    8261
+   ],
+   "choice_index_counts": [
+    2175,
+    1416,
+    1023,
+    924,
+    468,
+    480,
+    370,
+    8261
+   ],
+   "n_seeds": 10,
+   "per_seed_blocking": [
+    0.243,
+    0.23850000000000005,
+    0.245,
+    0.246,
+    0.24150000000000005,
+    0.24850000000000005,
+    0.247,
+    0.238,
+    0.24550000000000005,
+    0.24850000000000005
+   ],
+   "requests": 20000
+  },
+  "max_bottleneck": {
+   "blocking": 0.17210000000000003,
+   "candidate_count_histogram": [
+    3442,
+    1481,
+    1186,
+    728,
+    739,
+    463,
+    369,
+    355,
+    11237
+   ],
+   "choice_index_counts": [
+    7708,
+    2985,
+    1822,
+    1180,
+    953,
+    624,
+    677,
+    609
+   ],
+   "n_seeds": 10,
+   "per_seed_blocking": [
+    0.16500000000000004,
+    0.16749999999999998,
+    0.16449999999999998,
+    0.17600000000000005,
+    0.1765,
+    0.18600000000000005,
+    0.17600000000000005,
+    0.15849999999999997,
+    0.18000000000000005,
+    0.17100000000000004
+   ],
+   "requests": 20000
+  },
+  "min_max_pressure": {
+   "blocking": 0.17265000000000003,
+   "candidate_count_histogram": [
+    3453,
+    1500,
+    1185,
+    738,
+    739,
+    467,
+    382,
+    351,
+    11185
+   ],
+   "choice_index_counts": [
+    7707,
+    2975,
+    1838,
+    1197,
+    928,
+    645,
+    665,
+    592
+   ],
+   "n_seeds": 10,
+   "per_seed_blocking": [
+    0.16500000000000004,
+    0.17200000000000004,
+    0.16449999999999998,
+    0.1765,
+    0.1785,
+    0.1865,
+    0.17400000000000004,
+    0.15849999999999997,
+    0.18000000000000005,
+    0.17100000000000004
+   ],
+   "requests": 20000
+  },
+  "static_future_feasibility_preview": {
+   "blocking": 0.17504999999999998,
+   "candidate_count_histogram": [
+    3501,
+    2056,
+    1369,
+    881,
+    797,
+    535,
+    434,
+    399,
+    10028
+   ],
+   "choice_index_counts": [
+    15402,
+    519,
+    264,
+    116,
+    83,
+    49,
+    37,
+    29
+   ],
+   "n_seeds": 10,
+   "per_seed_blocking": [
+    0.16549999999999998,
+    0.17000000000000004,
+    0.17100000000000004,
+    0.18100000000000005,
+    0.1795,
+    0.18100000000000005,
+    0.1835,
+    0.15949999999999998,
+    0.1845,
+    0.17500000000000004
+   ],
+   "requests": 20000
+  },
+  "sum_pressure": {
+   "blocking": 0.16759999999999997,
+   "candidate_count_histogram": [
+    3352,
+    1328,
+    1147,
+    672,
+    659,
+    454,
+    370,
+    347,
+    11671
+   ],
+   "choice_index_counts": [
+    6818,
+    3261,
+    1862,
+    1282,
+    1054,
+    777,
+    826,
+    768
+   ],
+   "n_seeds": 10,
+   "per_seed_blocking": [
+    0.16200000000000003,
+    0.15749999999999997,
+    0.16049999999999998,
+    0.17500000000000004,
+    0.1805,
+    0.18300000000000005,
+    0.16600000000000004,
+    0.15449999999999997,
+    0.1725,
+    0.16449999999999998
+   ],
+   "requests": 20000
+  },
+  "uniform": {
+   "blocking": 0.21885,
+   "candidate_count_histogram": [
+    4377,
+    2029,
+    1361,
+    972,
+    837,
+    490,
+    453,
+    380,
+    9101
+   ],
+   "choice_index_counts": [
+    4520,
+    2583,
+    1866,
+    1594,
+    1392,
+    1313,
+    1197,
+    1158
+   ],
+   "n_seeds": 10,
+   "per_seed_blocking": [
+    0.21550000000000002,
+    0.21199999999999997,
+    0.21450000000000002,
+    0.22399999999999998,
+    0.21999999999999997,
+    0.22850000000000004,
+    0.22599999999999998,
+    0.20350000000000001,
+    0.22899999999999998,
+    0.21550000000000002
+   ],
+   "requests": 20000
+  }
+ },
+ "scope": "For each current candidate, reserve the current flow on a graph copy, then independently test each next W request for feasibility on that fixed state. No future departures or admissions are simulated. This is not an optimal clairvoyant policy or an upper bound."
+}

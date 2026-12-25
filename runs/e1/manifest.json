@@ -6,7 +6,7 @@
     "--set",
     "eval.seeds=10",
     "--out",
-    "simulator/runs/papera_final/e1_10seed"
+    "runs/e1"
   ],
   "config": {
     "data": {
@@ -144,7 +144,7 @@
   "git_commit": "unversioned",
   "host": "sandbox",
   "notes": {
-    "log": "simulator/runs/papera_final/e1_10seed/requests.parquet"
+    "log": "runs/e1/requests.parquet"
   },
   "seeds": {
     "base": 20261217,

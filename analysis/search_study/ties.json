@@ -1,0 +1,465 @@
+{
+ "compared": 300,
+ "first_runs": 150,
+ "first_differ": 0,
+ "rule_runs": 150,
+ "rule_differ": 45,
+ "different_paths": 35523,
+ "exact_ties": 45,
+ "decisions_changed_runs": 9,
+ "decisions_changed": 4695,
+ "max_run_shift": 0.002603413364188595,
+ "max_case_shift": 0.00033323826016867786,
+ "runs": [
+  {
+   "id": "A/usnet_load_0.3/rule_32_8/0",
+   "case": "usnet_load_0.3",
+   "method": "rule_32_8",
+   "paths": 7,
+   "decisions": 1,
+   "new": 0.1085,
+   "old": 0.108,
+   "tie": true
+  },
+  {
+   "id": "A/usnet_load_0.3/rule_32_8/2",
+   "case": "usnet_load_0.3",
+   "method": "rule_32_8",
+   "paths": 2,
+   "decisions": 0,
+   "new": 0.1005,
+   "old": 0.1005,
+   "tie": true
+  },
+  {
+   "id": "A/usnet_load_0.3/rule_32_8/4",
+   "case": "usnet_load_0.3",
+   "method": "rule_32_8",
+   "paths": 2,
+   "decisions": 0,
+   "new": 0.1125,
+   "old": 0.1125,
+   "tie": true
+  },
+  {
+   "id": "A/wax200/rule_32_8/4",
+   "case": "wax200",
+   "method": "rule_32_8",
+   "paths": 3516,
+   "decisions": 444,
+   "new": 0.17486259762800116,
+   "old": 0.17746601099218975,
+   "tie": true
+  },
+  {
+   "id": "A/wax200/rule_32_8/8",
+   "case": "wax200",
+   "method": "rule_32_8",
+   "paths": 1135,
+   "decisions": 127,
+   "new": 0.17582738008456042,
+   "old": 0.1765563493220586,
+   "tie": true
+  },
+  {
+   "id": "A/ba500/rule_32_8/5",
+   "case": "ba500",
+   "method": "rule_32_8",
+   "paths": 10053,
+   "decisions": 1439,
+   "new": 0.27714844908368425,
+   "old": 0.27833461835003853,
+   "tie": true
+  },
+  {
+   "id": "A/ba500/rule_32_8/8",
+   "case": "ba500",
+   "method": "rule_32_8",
+   "paths": 9640,
+   "decisions": 1425,
+   "new": 0.2736220472440945,
+   "old": 0.27254831782390837,
+   "tie": true
+  },
+  {
+   "id": "A/wax500/rule_32_8/3",
+   "case": "wax500",
+   "method": "rule_32_8",
+   "paths": 10867,
+   "decisions": 1256,
+   "new": 0.22302077484559235,
+   "old": 0.22358225715889948,
+   "tie": true
+  },
+  {
+   "id": "A/tatanld/rule_32_8/0",
+   "case": "tatanld",
+   "method": "rule_32_8",
+   "paths": 8,
+   "decisions": 0,
+   "new": 0.192,
+   "old": 0.192,
+   "tie": true
+  },
+  {
+   "id": "A/tatanld/rule_32_8/1",
+   "case": "tatanld",
+   "method": "rule_32_8",
+   "paths": 17,
+   "decisions": 0,
+   "new": 0.169,
+   "old": 0.169,
+   "tie": true
+  },
+  {
+   "id": "A/tatanld/rule_32_8/2",
+   "case": "tatanld",
+   "method": "rule_32_8",
+   "paths": 52,
+   "decisions": 0,
+   "new": 0.1875,
+   "old": 0.1875,
+   "tie": true
+  },
+  {
+   "id": "A/tatanld/rule_32_8/3",
+   "case": "tatanld",
+   "method": "rule_32_8",
+   "paths": 10,
+   "decisions": 0,
+   "new": 0.176,
+   "old": 0.176,
+   "tie": true
+  },
+  {
+   "id": "A/tatanld/rule_32_8/4",
+   "case": "tatanld",
+   "method": "rule_32_8",
+   "paths": 6,
+   "decisions": 0,
+   "new": 0.1785,
+   "old": 0.1785,
+   "tie": true
+  },
+  {
+   "id": "A/tatanld/rule_32_8/6",
+   "case": "tatanld",
+   "method": "rule_32_8",
+   "paths": 5,
+   "decisions": 0,
+   "new": 0.195,
+   "old": 0.195,
+   "tie": true
+  },
+  {
+   "id": "A/tatanld/rule_32_8/7",
+   "case": "tatanld",
+   "method": "rule_32_8",
+   "paths": 6,
+   "decisions": 0,
+   "new": 0.1765,
+   "old": 0.1765,
+   "tie": true
+  },
+  {
+   "id": "A/tatanld/rule_32_8/8",
+   "case": "tatanld",
+   "method": "rule_32_8",
+   "paths": 37,
+   "decisions": 1,
+   "new": 0.186,
+   "old": 0.1865,
+   "tie": true
+  },
+  {
+   "id": "A/tatanld/rule_32_8/9",
+   "case": "tatanld",
+   "method": "rule_32_8",
+   "paths": 3,
+   "decisions": 0,
+   "new": 0.1965,
+   "old": 0.1965,
+   "tie": true
+  },
+  {
+   "id": "A/gtsce/rule_32_8/1",
+   "case": "gtsce",
+   "method": "rule_32_8",
+   "paths": 6,
+   "decisions": 1,
+   "new": 0.1755,
+   "old": 0.175,
+   "tie": true
+  },
+  {
+   "id": "A/gtsce/rule_32_8/2",
+   "case": "gtsce",
+   "method": "rule_32_8",
+   "paths": 4,
+   "decisions": 0,
+   "new": 0.179,
+   "old": 0.179,
+   "tie": true
+  },
+  {
+   "id": "A/gtsce/rule_32_8/4",
+   "case": "gtsce",
+   "method": "rule_32_8",
+   "paths": 1,
+   "decisions": 0,
+   "new": 0.1895,
+   "old": 0.1895,
+   "tie": true
+  },
+  {
+   "id": "A/gtsce/rule_32_8/5",
+   "case": "gtsce",
+   "method": "rule_32_8",
+   "paths": 25,
+   "decisions": 0,
+   "new": 0.191,
+   "old": 0.191,
+   "tie": true
+  },
+  {
+   "id": "A/gtsce/rule_32_8/6",
+   "case": "gtsce",
+   "method": "rule_32_8",
+   "paths": 26,
+   "decisions": 0,
+   "new": 0.1935,
+   "old": 0.1935,
+   "tie": true
+  },
+  {
+   "id": "A/gtsce/rule_32_8/7",
+   "case": "gtsce",
+   "method": "rule_32_8",
+   "paths": 5,
+   "decisions": 0,
+   "new": 0.171,
+   "old": 0.171,
+   "tie": true
+  },
+  {
+   "id": "A/gtsce/rule_32_8/8",
+   "case": "gtsce",
+   "method": "rule_32_8",
+   "paths": 10,
+   "decisions": 0,
+   "new": 0.1875,
+   "old": 0.1875,
+   "tie": true
+  },
+  {
+   "id": "A/gtsce/rule_32_8/9",
+   "case": "gtsce",
+   "method": "rule_32_8",
+   "paths": 14,
+   "decisions": 0,
+   "new": 0.199,
+   "old": 0.199,
+   "tie": true
+  },
+  {
+   "id": "A/uscarrier/rule_32_8/3",
+   "case": "uscarrier",
+   "method": "rule_32_8",
+   "paths": 1,
+   "decisions": 0,
+   "new": 0.197,
+   "old": 0.197,
+   "tie": true
+  },
+  {
+   "id": "A/uscarrier/rule_32_8/7",
+   "case": "uscarrier",
+   "method": "rule_32_8",
+   "paths": 4,
+   "decisions": 0,
+   "new": 0.2065,
+   "old": 0.2065,
+   "tie": true
+  },
+  {
+   "id": "A/uscarrier/rule_32_8/8",
+   "case": "uscarrier",
+   "method": "rule_32_8",
+   "paths": 1,
+   "decisions": 0,
+   "new": 0.1835,
+   "old": 0.1835,
+   "tie": true
+  },
+  {
+   "id": "A/cogentco/rule_32_8/0",
+   "case": "cogentco",
+   "method": "rule_32_8",
+   "paths": 1,
+   "decisions": 0,
+   "new": 0.1815,
+   "old": 0.1815,
+   "tie": true
+  },
+  {
+   "id": "A/cogentco/rule_32_8/1",
+   "case": "cogentco",
+   "method": "rule_32_8",
+   "paths": 3,
+   "decisions": 0,
+   "new": 0.1875,
+   "old": 0.1875,
+   "tie": true
+  },
+  {
+   "id": "A/cogentco/rule_32_8/2",
+   "case": "cogentco",
+   "method": "rule_32_8",
+   "paths": 4,
+   "decisions": 0,
+   "new": 0.182,
+   "old": 0.182,
+   "tie": true
+  },
+  {
+   "id": "A/cogentco/rule_32_8/3",
+   "case": "cogentco",
+   "method": "rule_32_8",
+   "paths": 1,
+   "decisions": 0,
+   "new": 0.188,
+   "old": 0.188,
+   "tie": true
+  },
+  {
+   "id": "A/cogentco/rule_32_8/4",
+   "case": "cogentco",
+   "method": "rule_32_8",
+   "paths": 4,
+   "decisions": 0,
+   "new": 0.188,
+   "old": 0.188,
+   "tie": true
+  },
+  {
+   "id": "A/cogentco/rule_32_8/5",
+   "case": "cogentco",
+   "method": "rule_32_8",
+   "paths": 5,
+   "decisions": 1,
+   "new": 0.1925,
+   "old": 0.192,
+   "tie": true
+  },
+  {
+   "id": "A/cogentco/rule_32_8/6",
+   "case": "cogentco",
+   "method": "rule_32_8",
+   "paths": 2,
+   "decisions": 0,
+   "new": 0.179,
+   "old": 0.179,
+   "tie": true
+  },
+  {
+   "id": "A/cogentco/rule_32_8/7",
+   "case": "cogentco",
+   "method": "rule_32_8",
+   "paths": 1,
+   "decisions": 0,
+   "new": 0.204,
+   "old": 0.204,
+   "tie": true
+  },
+  {
+   "id": "A/kdl/rule_32_8/0",
+   "case": "kdl",
+   "method": "rule_32_8",
+   "paths": 2,
+   "decisions": 0,
+   "new": 0.2,
+   "old": 0.2,
+   "tie": true
+  },
+  {
+   "id": "A/kdl/rule_32_8/1",
+   "case": "kdl",
+   "method": "rule_32_8",
+   "paths": 2,
+   "decisions": 0,
+   "new": 0.1945,
+   "old": 0.1945,
+   "tie": true
+  },
+  {
+   "id": "A/kdl/rule_32_8/2",
+   "case": "kdl",
+   "method": "rule_32_8",
+   "paths": 8,
+   "decisions": 0,
+   "new": 0.199,
+   "old": 0.199,
+   "tie": true
+  },
+  {
+   "id": "A/kdl/rule_32_8/4",
+   "case": "kdl",
+   "method": "rule_32_8",
+   "paths": 6,
+   "decisions": 0,
+   "new": 0.1985,
+   "old": 0.1985,
+   "tie": true
+  },
+  {
+   "id": "A/kdl/rule_32_8/5",
+   "case": "kdl",
+   "method": "rule_32_8",
+   "paths": 6,
+   "decisions": 0,
+   "new": 0.2095,
+   "old": 0.2095,
+   "tie": true
+  },
+  {
+   "id": "A/kdl/rule_32_8/6",
+   "case": "kdl",
+   "method": "rule_32_8",
+   "paths": 8,
+   "decisions": 0,
+   "new": 0.2165,
+   "old": 0.2165,
+   "tie": true
+  },
+  {
+   "id": "A/kdl/rule_32_8/7",
+   "case": "kdl",
+   "method": "rule_32_8",
+   "paths": 3,
+   "decisions": 0,
+   "new": 0.198,
+   "old": 0.198,
+   "tie": true
+  },
+  {
+   "id": "A/kdl/rule_32_8/8",
+   "case": "kdl",
+   "method": "rule_32_8",
+   "paths": 2,
+   "decisions": 0,
+   "new": 0.201,
+   "old": 0.201,
+   "tie": true
+  },
+  {
+   "id": "A/kdl/rule_32_8/9",
+   "case": "kdl",
+   "method": "rule_32_8",
+   "paths": 2,
+   "decisions": 0,
+   "new": 0.1985,
+   "old": 0.1985,
+   "tie": true
+  }
+ ]
+}

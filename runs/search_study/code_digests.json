@@ -1,0 +1,279 @@
+{
+ "note": "The study plan and the runs hold digests of the program files that ran. The files in this release have no comments and use other folder names, so their digests differ. The syntax tree of each file, without docstrings, is the one of the file that ran, apart from the change named here.",
+ "digest_of_plan_that_ran": "86220deb7f228f8031f79ccff45d02ca6d1d1a3b569220d1debf6424be043a3e",
+ "files": [
+  {
+   "file": "simulator/gtnq/__init__.py",
+   "digest_of_file_that_ran": "d9e94ac788dddcec158a9aab3f8a903781b2aa352cdce00a8628c2cc8b500de1",
+   "file_in_release": "simulator/gtnq/__init__.py",
+   "digest_in_release": "ffb3a541d6d590ae2369dd022dda48d20ad3fb31006feaa01661f9985cc35e20",
+   "change": "version number only"
+  },
+  {
+   "file": "simulator/gtnq/agent/__init__.py",
+   "digest_of_file_that_ran": "ce29b4ea996a1b7a52da4dd13bcb7591f590d4b90ea1e0e304c99e1c0acd52de",
+   "file_in_release": "simulator/gtnq/agent/__init__.py",
+   "digest_in_release": "5b440bc01e92600c26b248e664d9e431994b43cf90eb0f028f98b19b8d76c2e4",
+   "change": "comments and docstrings removed"
+  },
+  {
+   "file": "simulator/gtnq/agent/encoder.py",
+   "digest_of_file_that_ran": "ca9cacde6825c98a79dcd8c88a3b538d151a05793a3f7125fb30baa0e839f59f",
+   "file_in_release": "simulator/gtnq/agent/encoder.py",
+   "digest_in_release": "410006564100e4175a4a4ee03732782674c0e1afbadeb16bb53d95abee47c258",
+   "change": "comments and docstrings removed"
+  },
+  {
+   "file": "simulator/gtnq/agent/features.py",
+   "digest_of_file_that_ran": "9a3cf31c2381cd3c0e9fcd0aa0e989c2f03cfe4859e8111bb3830e17b0b37725",
+   "file_in_release": "simulator/gtnq/agent/features.py",
+   "digest_in_release": "599fb5ffe80c5b44d6dba101ca5b78aa63ebdb7503b547f72843b8a247c97fc4",
+   "change": "comments and docstrings removed"
+  },
+  {
+   "file": "simulator/gtnq/agent/heads.py",
+   "digest_of_file_that_ran": "d785d0e1ceaa192f1a489148d4d1d2fe4b815adea6648a1c7f0b68687b3068c7",
+   "file_in_release": "simulator/gtnq/agent/heads.py",
+   "digest_in_release": "c37b1b87c30243ee69520dc5716c49abdcd37ab835b445b6c7d13b5ffc1307e4",
+   "change": "comments and docstrings removed"
+  },
+  {
+   "file": "simulator/gtnq/agent/policy.py",
+   "digest_of_file_that_ran": "6ac5d7470f5860b42fb9fdf7ca64354902ce749bc51fe86a6c02baacabb4af49",
+   "file_in_release": "simulator/gtnq/agent/policy.py",
+   "digest_in_release": "c98c58da92ec74c90139ab6864c1f0d17b78483da217cdf3200769002cd4244a",
+   "change": "comments and docstrings removed"
+  },
+  {
+   "file": "simulator/gtnq/agent/replay.py",
+   "digest_of_file_that_ran": "42e9aa88e1fce5f0023b3f0b072f4d4e9e3d4ede42ec8769f17c47b4434c2170",
+   "file_in_release": "simulator/gtnq/agent/replay.py",
+   "digest_in_release": "30330361ba79b052f6f1a145b5be611936966d1bb5791c3afbae830dd2694ce6",
+   "change": "comments and docstrings removed"
+  },
+  {
+   "file": "simulator/gtnq/agent/train.py",
+   "digest_of_file_that_ran": "55399f511bf1684ec088e5dd45baeb3b99fd9d3d0c121114013943333de1603c",
+   "file_in_release": "simulator/gtnq/agent/train.py",
+   "digest_in_release": "14611680043ed0c90515a59cb8cf0b45c9e3306347e6aaacaffabca91101e6ca",
+   "change": "comments and docstrings removed"
+  },
+  {
+   "file": "simulator/gtnq/config.py",
+   "digest_of_file_that_ran": "b725a157664267cb144915b87acf5e26067c770c1443bbe4076a940a5af5694f",
+   "file_in_release": "simulator/gtnq/config.py",
+   "digest_in_release": "7ceab419739a229a4e7d20eae593af6ea786a10cfb0142e9cce7b628c43c5cc2",
+   "change": "comments and docstrings removed"
+  },
+  {
+   "file": "simulator/gtnq/datasets.py",
+   "digest_of_file_that_ran": "f54bc27510fed73564c6d8c686b057d4c2a74b7148935b7bc8be3da7a660f989",
+   "file_in_release": "simulator/gtnq/datasets.py",
+   "digest_in_release": "4ded0d0d9055acb7dfef1742f5801fd6493f6eb5c25c21d8f41d4c9227e6c4a0",
+   "change": "comments and docstrings removed"
+  },
+  {
+   "file": "simulator/gtnq/env.py",
+   "digest_of_file_that_ran": "331f004dd39e59f3d501637e8cc28386e1a7f952a8afb78423a7f0fe4ce5de4f",
+   "file_in_release": "simulator/gtnq/env.py",
+   "digest_in_release": "ca8efde2ff8f2eb9c123ece3e22ea602f42a7601a7263af93d2c1b05a8aa2fba",
+   "change": "comments and docstrings removed"
+  },
+  {
+   "file": "simulator/gtnq/graph.py",
+   "digest_of_file_that_ran": "6860b3fe6de431aa5dfac7af52d982b2a33ccc79b16f9a16059f620cad2058a9",
+   "file_in_release": "simulator/gtnq/graph.py",
+   "digest_in_release": "ae745b339ab1c7e149498431c1f653a6622ac600ccc568fca73072a0e96093cf",
+   "change": "comments and docstrings removed"
+  },
+  {
+   "file": "simulator/gtnq/metrics.py",
+   "digest_of_file_that_ran": "381842005e73bc18995c65c2e28e007c3f41f4bc764822a76be8f593ff2218ab",
+   "file_in_release": "simulator/gtnq/metrics.py",
+   "digest_in_release": "81fd16ee46c876cc2ac0ecee9ab66af7af62b6bbba2450d45018f07948301b9e",
+   "change": "comments and docstrings removed"
+  },
+  {
+   "file": "simulator/gtnq/oracle.py",
+   "digest_of_file_that_ran": "f0c71ee4be71d7b1f8c3ca392fa491b0e50dc24d8600ec520830a911361dc45a",
+   "file_in_release": "simulator/gtnq/oracle.py",
+   "digest_in_release": "cd1cda4b7d8b10599c5effc084ef7a1ed52e08defd6a55f5cee83844493d0b62",
+   "change": "comments and docstrings removed"
+  },
+  {
+   "file": "simulator/gtnq/provenance.py",
+   "digest_of_file_that_ran": "387771b6b524c608bf116d52a6f79041c30095fe501a88d0f72aaa02fd13ba32",
+   "file_in_release": "simulator/gtnq/provenance.py",
+   "digest_in_release": "c7481a6f7e8ea24f6b6be4374b2380dcde6fdc51249834dab22c3cdf389d5212",
+   "change": "comments and docstrings removed"
+  },
+  {
+   "file": "simulator/gtnq/qos.py",
+   "digest_of_file_that_ran": "7ed7b0caf02382151db9586618c99a93c4e60579e65c3faf098b97fbcb25d844",
+   "file_in_release": "simulator/gtnq/qos.py",
+   "digest_in_release": "3884f0145e5075f88bfa51f973bd81d232de9ddb6eb2de5b7087a7338f677530",
+   "change": "comments and docstrings removed"
+  },
+  {
+   "file": "simulator/gtnq/runlog.py",
+   "digest_of_file_that_ran": "61502dc09ad7df99bd8d16066fec73c19cb0984f54ee885a7ad574af99ce1250",
+   "file_in_release": "simulator/gtnq/runlog.py",
+   "digest_in_release": "7265ec00a4253df97e646b7184a39df5e5051daf7d096c1f5dcce3927223166e",
+   "change": "comments and docstrings removed"
+  },
+  {
+   "file": "simulator/gtnq/runner.py",
+   "digest_of_file_that_ran": "ec97678bf9dadca3892019fe3f1fb3a570367f361cab6356d927a94432c26fea",
+   "file_in_release": "simulator/gtnq/runner.py",
+   "digest_in_release": "27427d009ad4fd46835e735d3f1e5e3207f370eb5e3c620904c246ec99f95e16",
+   "change": "comments and docstrings removed"
+  },
+  {
+   "file": "simulator/gtnq/solvers/__init__.py",
+   "digest_of_file_that_ran": "40d70fda2f84dddfb8e3a0524ccaa0535bbee416b94397d4d21be745d010e5f9",
+   "file_in_release": "simulator/gtnq/solvers/__init__.py",
+   "digest_in_release": "f5356ecc884341937c8e00b0f2f4205a5056c94cb433ca8f2eb4f5469c16b09c",
+   "change": "comments and docstrings removed"
+  },
+  {
+   "file": "simulator/gtnq/solvers/base.py",
+   "digest_of_file_that_ran": "f8ee2c74cb63aeee46891737511fb9388757ca3f4e282ddf912ef318c62815bb",
+   "file_in_release": "simulator/gtnq/solvers/base.py",
+   "digest_in_release": "b88e454f6a59f161fd91187e0664965f96453610e972883493900ed9dfd6ef56",
+   "change": "comments and docstrings removed"
+  },
+  {
+   "file": "simulator/gtnq/solvers/classical.py",
+   "digest_of_file_that_ran": "3e67921da0bca1398a0f09280fc99ed772d7ed4d0c84ac94beb73c210dc1ad8b",
+   "file_in_release": "simulator/gtnq/solvers/classical.py",
+   "digest_in_release": "977eab882a36dbb584394355dd234cf9f402dcb3a47383675a57de55ea2198f8",
+   "change": "comments and docstrings removed"
+  },
+  {
+   "file": "simulator/gtnq/solvers/exact_online.py",
+   "digest_of_file_that_ran": "84cf3cca450cec8c9ceab72ee458003bf5936d82ed1ca9d702829a431cd216b2",
+   "file_in_release": "simulator/gtnq/solvers/exact_online.py",
+   "digest_in_release": "a7be67d8693fbd3a781fd99e17f2f988a057ddcb1bd231b5d41c1210323bec25",
+   "change": "comments and docstrings removed"
+  },
+  {
+   "file": "simulator/gtnq/solvers/online.py",
+   "digest_of_file_that_ran": "38e9c13cc03d84af7b43a2dea069d776cbd3408229b91e455293cf5119dd2ae1",
+   "file_in_release": "simulator/gtnq/solvers/online.py",
+   "digest_in_release": "efa277c1ad83d43649c73457dce4256efce39a7f315ecd03d126bb0d79d56f5e",
+   "change": "comments and docstrings removed"
+  },
+  {
+   "file": "simulator/gtnq/solvers/search_baselines.py",
+   "digest_of_file_that_ran": "6b54f9a5fc7710d68b423a0906a544d2340207996bd5e954820034d3e23f7ba8",
+   "file_in_release": "simulator/gtnq/solvers/search_baselines.py",
+   "digest_in_release": "4d591ad417bd953690e61b48e9ccd66924727477d8bfb6619a8b4022f73ce833",
+   "change": "comments and docstrings removed"
+  },
+  {
+   "file": "simulator/gtnq/stats.py",
+   "digest_of_file_that_ran": "f176ef4d23e40f4cafa6fd586a3f986fe3f2a50e1e4ecc45dc3e0c2c464dc177",
+   "file_in_release": "simulator/gtnq/stats.py",
+   "digest_in_release": "f2e9f3a0c7da93518a0fc959faffa3edabbabdc7b4b3984e572b4ab053fe5eab",
+   "change": "comments and docstrings removed"
+  },
+  {
+   "file": "simulator/gtnq/timing.py",
+   "digest_of_file_that_ran": "25eff8519da9c233f886673e5ad26f86c1de27646dab3553763b3f4f6480951b",
+   "file_in_release": "simulator/gtnq/timing.py",
+   "digest_in_release": "63c3561b5cb5ec03f8a728b6bf5ccabd2d6c7a6cace9d9f18032b25e5fdf31f0",
+   "change": "comments and docstrings removed"
+  },
+  {
+   "file": "simulator/gtnq/zoo.py",
+   "digest_of_file_that_ran": "4eda01de75da88e4a0c3df080bfface968d575421efdd0ec5709df8c1a0c1384",
+   "file_in_release": "simulator/gtnq/zoo.py",
+   "digest_in_release": "79db8a92c6c27f28877991f78dde0608cc3d88cdcb074266e48e459b00f45cd1",
+   "change": "comments and docstrings removed"
+  },
+  {
+   "file": "simulator/scripts/run_search_study.py",
+   "digest_of_file_that_ran": "84e09dc50808851f07b923eceb6cde9c708a307725104fc64d2319d6ed1f6f4c",
+   "file_in_release": "simulator/scripts/run_search_study.py",
+   "digest_in_release": "d0c21ca746a73c7ca0467e6b0fc272a11e64c533757c8982acac921bf42059d6",
+   "change": "comments and docstrings removed, folder names changed"
+  },
+  {
+   "file": "simulator/scripts/verify_search_study.py",
+   "digest_of_file_that_ran": "4288bf0d663442211caf1e2cd21a64ebf76a2975132a211fb2297c709dc80e9d",
+   "file_in_release": "simulator/scripts/verify_search_study.py",
+   "digest_in_release": "7bd2b772932fef6573a269476bac95c6472390d7d402cc7c29905aa6be83ca76",
+   "change": "comments and docstrings removed, folder names changed"
+  },
+  {
+   "file": "simulator/scripts/verify_earlier_runs.py",
+   "digest_of_file_that_ran": "04610ea80b146389057eec610bfe9f6d238aa16f90ff86cf63b4e2a40afa9b70",
+   "file_in_release": "simulator/scripts/verify_earlier_runs.py",
+   "digest_in_release": "8dfe4007177b8d109113ea59bd019b03b51c674b0e0d97ef35f84982b0117876",
+   "change": "comments and docstrings removed, folder names changed"
+  },
+  {
+   "file": "simulator/scripts/check_score_ties.py",
+   "digest_of_file_that_ran": "ba8035a3d78d92d1f4f2f95ed7c911059ae2f7d4b513237d6c035547d006fb3f",
+   "file_in_release": "simulator/scripts/check_score_ties.py",
+   "digest_in_release": "f877842902c6c7562c2456464ad8fd7a3a4b434bfccd2ad032342e3c06bc529a",
+   "change": "comments and docstrings removed"
+  },
+  {
+   "file": "simulator/scripts/export_search_study.py",
+   "digest_of_file_that_ran": "90f591256bc8e847c7e633fe51154d0133071fc735d19a04642be848fa2ebe39",
+   "file_in_release": "simulator/scripts/export_search_study.py",
+   "digest_in_release": "74bef4f1436d0cb3dc424fc6676c45e3aeba5b246ff509e637e6b4a898995f5c",
+   "change": "comments and docstrings removed"
+  },
+  {
+   "file": "simulator/scripts/analyze_search_study.py",
+   "digest_of_file_that_ran": "f10a5d4370b3ac662ec70272c02eb96cbcec9393757145340570147c4802913c",
+   "file_in_release": "simulator/scripts/analyze_search_study.py",
+   "digest_in_release": "c29506c826e5558341fa04987cdd9524af902163388522e140706b84d0c8fc34",
+   "change": "comments and docstrings removed"
+  },
+  {
+   "file": "simulator/scripts/test_search_baselines.py",
+   "digest_of_file_that_ran": "dd49ced7294916ef827c3a6885ddbc44dc5323c94b09187bc65b351c9738bc75",
+   "file_in_release": "simulator/scripts/test_search_baselines.py",
+   "digest_in_release": "0e6baab57f12f95d0883c1892a18777b4d18acecafc0a7e218895da53956ef7a",
+   "change": "comments and docstrings removed"
+  },
+  {
+   "file": "simulator/scripts/check_checkpoints.py",
+   "digest_of_file_that_ran": "229cbd8f7d42d2627f439978c70cb080cdafb1b8c665daae3fd20988d47f9f3b",
+   "file_in_release": "simulator/scripts/check_checkpoints.py",
+   "digest_in_release": "5ed16d98f89ecab1b27d4594d91f27d67d157c9bfe1f372bdcdb7437aee4eb9f",
+   "change": "comments and docstrings removed, folder names changed"
+  },
+  {
+   "file": "simulator/scripts/time_search_study.py",
+   "digest_of_file_that_ran": "f435522c8b0a7a43eb4571a60a71a75ca9606ad0c22c8ae466d5b23f86432bc9",
+   "file_in_release": "simulator/scripts/time_search_study.py",
+   "digest_in_release": "c58446c1f436c9cc7c3679fd790d44924f49a63582bbf28122a94e5721e98534",
+   "change": "comments and docstrings removed, folder names changed"
+  },
+  {
+   "file": "simulator/scripts/run_papera_revision.py",
+   "digest_of_file_that_ran": "3b75cc3b206d1d00c87fa191a008ab7f7c00db820359b03fc7a7f7348e5c0af7",
+   "file_in_release": "simulator/scripts/run_earlier_runs.py",
+   "digest_in_release": "db1ebf01f529739716c53f1d96f9202ff7258a0fb0176834fc1c08bc12c1273e",
+   "change": "comments and docstrings removed, folder names changed"
+  },
+  {
+   "file": "simulator/scripts/diag_signal_faithful.py",
+   "digest_of_file_that_ran": "01823c3dc85885f09bbbc04e94de6e2587860f353a1249aa91b891194b51cb17",
+   "file_in_release": "simulator/scripts/run_decision_diagnostic.py",
+   "digest_in_release": "5785b9b96fde2b834dd2ba5be9a0d5913b94d1ad881edd50c62a0792b0f5b72a",
+   "change": "comments and docstrings removed, folder names changed"
+  },
+  {
+   "file": "simulator/scripts/diag_headroom_faithful.py",
+   "digest_of_file_that_ran": "b88bfd2efbc592dffe76b3dc524a93188e53024f95cf2f34e7d07ea23170a0f9",
+   "file_in_release": "simulator/scripts/run_simple_choices.py",
+   "digest_in_release": "2e9d0160ca0affe30079ac9a801325bbbf5a16cfe1856170a097484a62ba75d3",
+   "change": "comments and docstrings removed, folder names changed"
+  }
+ ]
+}

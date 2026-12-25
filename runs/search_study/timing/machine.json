@@ -1,0 +1,7 @@
+{
+ "cpu": "",
+ "python": "3.14.4",
+ "numpy": "2.3.5",
+ "logical_cpu": 5,
+ "threads": 1
+}
